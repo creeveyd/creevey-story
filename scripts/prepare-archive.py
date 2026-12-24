@@ -165,7 +165,41 @@ def census_supplement(folder, people):
     records = json.loads((folder / "evidence.json").read_text())["new_records"]
     return [dict(id=r["id"], title=r["title"], date=r["title"].split()[0], kind="Census",
                  status="Strong Lead" if r["id"] in {"N02", "N07", "N08"} else "Confirmed",
-                 source=r["url"], summary=r["summary"]) for r in records]
+                 source=r["url"], summary=r["summary"])
+            for r in records if r["id"] in {f"N{i:02}" for i in range(1, 9)}]
+
+
+def lawlor_supplement(folder, people):
+    records = {r["id"]: r for r in json.loads((folder / "evidence.json").read_text())["new_records"]}
+    profiles = {p["id"]: p for p in people}
+    profiles["P05"].update(
+        aliases="Bill · Sonny",
+        bio="Bill worked for Aer Lingus. His family remembers him moving from inner-city Dublin through Donnycarney to Whitehall. Thom’s lists a William Lawlor at the family’s address, 12 Glencorp Road, in 1972 and 1986, a likely match. The Dublin Cemeteries Trust search matches that address and records his burial at Dardistown in 1996, aged 59. His parents are still unknown.",
+        documents=["D02", "N10", "N09", "N13", "N14"],
+    )
+    profiles["P06"].update(
+        bio="Missy’s 2013 RIP.ie notice identifies her as the widow of William ‘Sonny’ Lawlor and names Whitehall as her home. The Dublin Cemeteries Trust search matches 12 Glencorp Road and records her burial at Dardistown in 2013, aged 77. Family recollection names Patrick and Catherine Hunt as her parents; Catherine’s birth surname is still unknown.",
+        documents=["D02", "N09", "N11"],
+    )
+    for id_ in ("P11", "P12"):
+        profiles[id_].update(
+            bio="Bill’s parents are still unknown. The Donnycarney listings for Leo Lawlor and J. Lalor have not been linked to Bill. The next step is to request his 1936 birth registration and his marriage to Ellen Hunt around 1960 from the GRO Research Room.",
+            documents=["N15", "N16", "N17"],
+        )
+    catalogue = {
+        "N09": ("13 Sep 2013", "Death notice", "Confirmed", "The RIP.ie notice identifies Ellen of Whitehall as the widow of William ‘Sonny’ Lawlor and announces burial at Dardistown Cemetery."),
+        "N10": ("1996", "Burials", "Confirmed", "Dublin Cemeteries Trust record 787608 matches an address search for 12 Glencorp Road. William was buried at Dardistown, aged 59. The public preview does not verify the plot."),
+        "N11": ("2013", "Burials", "Confirmed", "Dublin Cemeteries Trust record 964974 matches an address search for 12 Glencorp Road. Ellen was buried at Dardistown, aged 77. The public preview does not verify a shared plot."),
+        "N12": ("1971", "Directory", "Confirmed", "Thom’s lists Catherine Flanagan at 12 Glencorp Road. No connection to the Lawlor or Hunt family is established."),
+        "N13": ("1972", "Directory", "Strong Lead", "Thom’s lists William Lawlor at 12 Glencorp Road. The known family address makes this a likely match to Bill, but the listing does not establish his move date."),
+        "N14": ("1986", "Directory", "Strong Lead", "Thom’s again lists William Lawlor at 12 Glencorp Road. The known family address makes this a likely match to Bill."),
+        "N15": ("1936", "Directory", "Unlinked", "Thom’s lists Leo Lawlor at 6 Elm Road, Donnycarney. No evidence links this entry to Bill or identifies his parents."),
+        "N16": ("1940", "Directory", "Unlinked", "Thom’s lists Leo Lawlor at 6 Elm Road and J. Lalor at 78 Oak Road, Donnycarney. Neither is linked to Bill."),
+        "N17": ("1943", "Directory", "Unlinked", "Thom’s again lists Leo Lawlor at 6 Elm Road and J. Lalor at 78 Oak Road, Donnycarney. Neither is linked to Bill."),
+    }
+    return [dict(id=id_, title=records[id_]["title"], date=date, kind=kind, status=status,
+                 source=records[id_]["url"], summary=summary)
+            for id_, (date, kind, status, summary) in catalogue.items()]
 
 
 def main():
@@ -182,6 +216,7 @@ def main():
     lock_keeper.update(image=addendum[-1]["image"])
     people = gather_people(report)
     records += census_supplement(args.research, people)
+    records += lawlor_supplement(args.research, people)
     DATA.mkdir(parents=True, exist_ok=True)
     for name, data in [("records", records), ("people", people)]:
         (DATA / f"{name}.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")

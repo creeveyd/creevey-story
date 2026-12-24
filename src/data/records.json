@@ -514,5 +514,86 @@
     "status": "Strong Lead",
     "source": "https://nationalarchives.ie/collections/search-the-1926-census/search-results/?surname__icontains=Fleming&county=Dublin&townland__icontains=Slutsend",
     "summary": "Marcella Margaret Fleming's older brother John Fleming (40, born Dublin) and wife Mary (48) still living in Slutsend/West Farm."
+  },
+  {
+    "id": "N09",
+    "title": "RIP.ie notice 194452 — Ellen 'Missy' Lawlor (née Hunt), 13 September 2013",
+    "date": "13 Sep 2013",
+    "kind": "Death notice",
+    "status": "Confirmed",
+    "source": "https://rip.ie/death-notice/ellen-lawlor-dublin-194452",
+    "summary": "The RIP.ie notice identifies Ellen of Whitehall as the widow of William ‘Sonny’ Lawlor and announces burial at Dardistown Cemetery."
+  },
+  {
+    "id": "N10",
+    "title": "Dublin Cemeteries Trust record 787608 — William Lawlor, Dardistown",
+    "date": "1996",
+    "kind": "Burials",
+    "status": "Confirmed",
+    "source": "https://www.dctrust.ie/genealogy/search.html?firstname=William&lastname=Lawlor&address=12%20Glencorp&dod=1996&optionsDOD=0&cmspage=1",
+    "summary": "Dublin Cemeteries Trust record 787608 matches an address search for 12 Glencorp Road. William was buried at Dardistown, aged 59. The public preview does not verify the plot."
+  },
+  {
+    "id": "N11",
+    "title": "Dublin Cemeteries Trust record 964974 — Ellen Lawlor, Dardistown",
+    "date": "2013",
+    "kind": "Burials",
+    "status": "Confirmed",
+    "source": "https://www.dctrust.ie/genealogy/search.html?firstname=Ellen&lastname=Lawlor&address=12%20Glencorp&dod=2013&optionsDOD=0&cmspage=1",
+    "summary": "Dublin Cemeteries Trust record 964974 matches an address search for 12 Glencorp Road. Ellen was buried at Dardistown, aged 77. The public preview does not verify a shared plot."
+  },
+  {
+    "id": "N12",
+    "title": "Thom's Street Directory 1971 — 12 Glencorp Road, Whitehall",
+    "date": "1971",
+    "kind": "Directory",
+    "status": "Confirmed",
+    "source": "https://griffiths.librariesireland.ie/thoms/page/052805",
+    "summary": "Thom’s lists Catherine Flanagan at 12 Glencorp Road. No connection to the Lawlor or Hunt family is established."
+  },
+  {
+    "id": "N13",
+    "title": "Thom's Street Directory 1972 — 12 Glencorp Road, Whitehall",
+    "date": "1972",
+    "kind": "Directory",
+    "status": "Strong Lead",
+    "source": "https://griffiths.librariesireland.ie/thoms/page/060435",
+    "summary": "Thom’s lists William Lawlor at 12 Glencorp Road. The known family address makes this a likely match to Bill, but the listing does not establish his move date."
+  },
+  {
+    "id": "N14",
+    "title": "Thom's Street Directory 1986 — 12 Glencorp Road, Whitehall",
+    "date": "1986",
+    "kind": "Directory",
+    "status": "Strong Lead",
+    "source": "https://griffiths.librariesireland.ie/thoms/page/068475",
+    "summary": "Thom’s again lists William Lawlor at 12 Glencorp Road. The known family address makes this a likely match to Bill."
+  },
+  {
+    "id": "N15",
+    "title": "Thom's Street Directory 1936 — Elm Road, Donnycarney",
+    "date": "1936",
+    "kind": "Directory",
+    "status": "Unlinked",
+    "source": "https://griffiths.librariesireland.ie/thoms/page/040408",
+    "summary": "Thom’s lists Leo Lawlor at 6 Elm Road, Donnycarney. No evidence links this entry to Bill or identifies his parents."
+  },
+  {
+    "id": "N16",
+    "title": "Thom's Street Directory 1940 — Elm Road and Oak Road, Donnycarney",
+    "date": "1940",
+    "kind": "Directory",
+    "status": "Unlinked",
+    "source": "https://griffiths.librariesireland.ie/thoms/page/043255",
+    "summary": "Thom’s lists Leo Lawlor at 6 Elm Road and J. Lalor at 78 Oak Road, Donnycarney. Neither is linked to Bill."
+  },
+  {
+    "id": "N17",
+    "title": "Thom's Street Directory 1943 — Elm Road and Oak Road, Donnycarney",
+    "date": "1943",
+    "kind": "Directory",
+    "status": "Unlinked",
+    "source": "https://griffiths.librariesireland.ie/thoms/page/048300",
+    "summary": "Thom’s again lists Leo Lawlor at 6 Elm Road and J. Lalor at 78 Oak Road, Donnycarney. Neither is linked to Bill."
   }
 ]

@@ -18,8 +18,8 @@ async function fixture(t) {
 test('the archive’s 12 scans and eight new census entries are complete and deduplicated', async () => {
   const records = await load('records')
   const ids = new Set(records.map(r => r.id))
-  assert.equal(ids.size, 56)
-  assert.equal(records.length, 56)
+  assert.equal(ids.size, 65)
+  assert.equal(records.length, 65)
   assert.equal(records.filter(r => /^N0[1-8]$/.test(r.id)).length, 8)
   assert.equal(records.filter(r => r.source.includes('cide-6837607')).length, 1)
   assert.ok(records.find(r => r.id === 'D19').image)
@@ -40,6 +40,23 @@ test('the archive’s 12 scans and eight new census entries are complete and ded
   assert.ok(deathCase >= 0)
   assert.doesNotMatch(mysteries[deathCase].title, /father/)
   assert.ok(highlights.some(item => item.target === 'mystery-' + (deathCase + 1)))
+})
+
+test('Lawlor and Hunt records distinguish verified sources from leads without publishing relatives from the notice', async () => {
+  const records = new Map((await load('records')).map(r => [r.id, r]))
+  const profiles = new Map((await load('people')).map(p => [p.id, p]))
+  for (const id of ['N09', 'N10', 'N11']) assert.equal(records.get(id).status, 'Confirmed')
+  for (const id of ['N13', 'N14']) assert.equal(records.get(id).status, 'Strong Lead')
+  for (const id of ['N15', 'N16', 'N17']) {
+    assert.equal(records.get(id).status, 'Unlinked')
+    assert.equal(records.get(id).kind, 'Directory')
+  }
+  assert.match(profiles.get('P05').aliases, /Sonny/)
+  assert.ok(profiles.get('P06').documents.includes('N09'))
+  assert.doesNotMatch(records.get('N09').summary, /mother|children|sisters|hospital/i)
+  for (const id of ['P11', 'P12']) assert.equal(profiles.get(id).status, 'Unknown')
+  const parents = mysteries.find(mystery => mystery.records.includes('N15'))
+  assert.match(parents.next, /GRO Research Room.*1936.*1960/)
 })
 
 test('profile relationships resolve without cycles and do not infer James’s parents', async () => {

@@ -333,7 +333,7 @@ function Dialog({ selection, previous, goBack, close, openPerson, openRecord }) 
   const { type, id } = selection
   const p = type === 'person' ? byPerson[id] : null
   const r = type === 'record' ? byRecord[id] : null
-  const externalLabel = id === 'D36' ? 'Search IrishGenealogy' : id === 'D02' ? 'Search Dublin Cemeteries Trust' : r?.source.includes('irishgenealogy.ie') ? 'Open on IrishGenealogy.ie' : 'Open archive source'
+  const externalLabel = id === 'D36' ? 'Search IrishGenealogy' : r?.source.includes('dctrust.ie') ? 'Search Dublin Cemeteries Trust' : r?.source.includes('irishgenealogy.ie') ? 'Open on IrishGenealogy.ie' : 'Open archive source'
   const relations = (label, ids) => <div><h3>{label}</h3>{ids.length
     ? <ul className="record-links">{ids.map(key => <li key={key}><button onClick={() => openPerson(key)}>{byPerson[key].name}{label === 'Parents' && p.provisionalParents.includes(key) && ' (provisional)'}<ArrowRight size={13} /></button></li>)}</ul>
     : <p>{label === 'Parents' ? 'No parents identified in this edition.' : 'No siblings listed in this edition.'}</p>}</div>
