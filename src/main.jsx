@@ -358,6 +358,9 @@ function Dialog({ selection, previous, goBack, close, openPerson, openRecord }) 
         <p>{r.summary}</p>
         {r.image && <ScanViewer key={id} record={r} />}
         <a className="text-button external-record" href={r.source} target="_blank" rel="noreferrer">{externalLabel} <ArrowUpRight size={16} /></a>
+        {r.additionalSources?.map(({ label, url }) => <div key={url}>
+          <a className="text-button external-record" href={url} target="_blank" rel="noreferrer">{label} <ArrowUpRight size={16} /></a>
+        </div>)}
         <p className="map-note">Opens external archive</p>
       </>}
     </div>

@@ -55,13 +55,13 @@ def sections(content, prefix):
 def gather_core(content):
     table = content.split("Full document catalogue", 1)[1].split("Complete family profile", 1)[0]
     strong = {"D05", "D06", "D08", "D13", "D17", "D18", "D22", "D25", "D27", "D30", "D31", "D34", "D33"}
-    exclusions = {"D03": "Unlinked", "D10": "Unresolved", "D12": "Unresolved", "D19": "Excluded",
+    exclusions = {"D10": "Unresolved", "D12": "Unresolved", "D19": "Excluded",
                   "D23": "Unlinked", "D24": "Unlinked", "D28": "Unlinked", "D32": "Unlinked", "D35": "Unlinked"}
     results = []
     for id_, title, body in sections(table, "D"):
         header, body = body.split("\n", 1)
         date, kind, *_ = header.split(" · ")
-        if id_ in {"D00", "D01", "D03"}:
+        if id_ in {"D00", "D01"}:
             date, kind = "1926", "Census"
         elif id_ == "D02":
             date, kind = "1996 & 2013", "Burials"
@@ -202,6 +202,37 @@ def lawlor_supplement(folder, people):
             for id_, (date, kind, status, summary) in catalogue.items()]
 
 
+def hunt_supplement(folder, railway_index):
+    evidence = {r["id"]: r for r in json.loads((folder / "evidence.json").read_text())["new_records"]}
+    catalogue = {
+        "N18": ("1901", "Census", "Two Hunt households lived at the same Lower Gardiner Street address: Patrick and Mary Ellen in one, Thomas and Rosanna in the other. The census does not establish a relationship between the households or to Missy."),
+        "N19": ("1911", "Census", "The Lower Gardiner Street return lists Patrick and Mary Hunt with children including nine-year-old Patrick and one-year-old Elizabeth. It gives Mary’s birthplace as Dublin, unlike the 1926 Railway Street return."),
+        "N20": ("1911", "Census", "Rosana Hunt, a widowed greengrocer, lived at 110 Lower Tyrone Street, later Railway Street. The shared address is a clue, not proof that she was the Mrs Hunt named in the 1926 return."),
+        "N21": ("1926", "Census", "Mary Hunt, a widow recorded as born in India, and four children shared a room at 6 Railway Street. Patrick was 24; Annie worked for a Mrs Hunt at number 110. No record identifies this Patrick as Missy’s father or establishes Indian ancestry for Missy’s family."),
+        "N22": ("1960–1986", "Burials", "Dublin Cemeteries Trust address searches surfaced Glasnevin burials for Mary, Michael, Elizabeth, Patrick and Kathleen Hunt. The previews show only the district, not a shared grave or any relationships. Neither Patrick nor Kathleen is established as Missy’s parent."),
+        "N23": ("2023", "Death notice", "The notice describes Lolly (Catherine) Lee, née Hunt, as ‘formerly of Liberty House’. The nickname, maiden name and address make her a candidate for Missy’s sister Lolly, but the notice does not name any siblings."),
+        "N24": ("1916", "Burials", "A Patrick Hunt died in 1916 aged 40. He is an unproved candidate for the older Patrick in the 1911 census; no address or relationship in the entry establishes the match."),
+    }
+    additional_sources = {
+        "N18": [("Second 1901 census household", evidence["N18"]["second_url"])],
+        "N21": [("National Archives census index", railway_index)],
+        "N22": list(zip(
+            ("Search burials: Mary Hunt", "Search burials: Michael Hunt", "Search burials: Elizabeth Hunt", "Search burials: Kathleen Hunt"),
+            evidence["N22"]["other_urls"],
+            strict=True,
+        )),
+    }
+    records = []
+    for id_, (date, kind, summary) in catalogue.items():
+        title = "Dublin Cemeteries Trust — Hunt burials returned by a Liberty House address search" if id_ == "N22" else evidence[id_]["title"]
+        entry = dict(id=id_, title=title, date=date, kind=kind, status="Unlinked",
+                     source=evidence[id_]["url"], summary=summary)
+        if id_ in additional_sources:
+            entry["additionalSources"] = [dict(label=label, url=url) for label, url in additional_sources[id_]]
+        records.append(entry)
+    return records
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("report", type=Path, help="Extracted core report text (pdftotext)")
@@ -212,11 +243,14 @@ def main():
     report = re.sub(r"\s*--- PAGE BREAK ---\s*Creevey family evidence report[^\n]*\n\d+\n", "\n", report)
     addendum = gather_addendum(args.addendum)
     records = [r for r in addendum if r["id"] != "A12"] + gather_core(report)
+    railway_index = next(r["source"] for r in records if r["id"] == "D03")
+    records = [r for r in records if r["id"] != "D03"]
     lock_keeper = next(r for r in records if r["id"] == "D19")
     lock_keeper.update(image=addendum[-1]["image"])
     people = gather_people(report)
     records += census_supplement(args.research, people)
     records += lawlor_supplement(args.research, people)
+    records += hunt_supplement(args.research, railway_index)
     DATA.mkdir(parents=True, exist_ok=True)
     for name, data in [("records", records), ("people", people)]:
         (DATA / f"{name}.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")

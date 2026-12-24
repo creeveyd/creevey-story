@@ -137,15 +137,6 @@
     "status": "Confirmed"
   },
   {
-    "id": "D03",
-    "title": "Railway Street",
-    "date": "1926",
-    "kind": "Census",
-    "summary": "Mary Hunt, a widow born in India, is listed with Patrick, Lizzie, Annie and Michael. Patrick was 24 and out of work. The surname and age alone cannot identify him as Ellen’s father. No Indian ancestry is established for this family.",
-    "source": "https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=565354",
-    "status": "Unlinked"
-  },
-  {
     "id": "D04",
     "title": "Michael Creevey & Bridget Gray",
     "date": "8 Jan 1911",
@@ -595,5 +586,98 @@
     "status": "Unlinked",
     "source": "https://griffiths.librariesireland.ie/thoms/page/048300",
     "summary": "Thom’s again lists Leo Lawlor at 6 Elm Road and J. Lalor at 78 Oak Road, Donnycarney. Neither is linked to Bill."
+  },
+  {
+    "id": "N18",
+    "title": "1901 Census — Hunt households, 97.5 and 97.6 Lower Gardiner Street",
+    "date": "1901",
+    "kind": "Census",
+    "status": "Unlinked",
+    "source": "https://api-census.nationalarchives.ie/census/query?census_year=1901&image_group=1275619&limit=300",
+    "summary": "Two Hunt households lived at the same Lower Gardiner Street address: Patrick and Mary Ellen in one, Thomas and Rosanna in the other. The census does not establish a relationship between the households or to Missy.",
+    "additionalSources": [
+      {
+        "label": "Second 1901 census household",
+        "url": "https://api-census.nationalarchives.ie/census/query?census_year=1901&image_group=1275620&limit=300"
+      }
+    ]
+  },
+  {
+    "id": "N19",
+    "title": "1911 Census — Patrick and Mary Hunt, 97.7 Lower Gardiner Street",
+    "date": "1911",
+    "kind": "Census",
+    "status": "Unlinked",
+    "source": "https://api-census.nationalarchives.ie/census/query?census_year=1911&image_group=13394&limit=300",
+    "summary": "The Lower Gardiner Street return lists Patrick and Mary Hunt with children including nine-year-old Patrick and one-year-old Elizabeth. It gives Mary’s birthplace as Dublin, unlike the 1926 Railway Street return."
+  },
+  {
+    "id": "N20",
+    "title": "1911 Census — Rosana Hunt, greengrocer, 110 Lower Tyrone Street",
+    "date": "1911",
+    "kind": "Census",
+    "status": "Unlinked",
+    "source": "https://api-census.nationalarchives.ie/census/query?census_year=1911&image_group=22931&limit=300",
+    "summary": "Rosana Hunt, a widowed greengrocer, lived at 110 Lower Tyrone Street, later Railway Street. The shared address is a clue, not proof that she was the Mrs Hunt named in the 1926 return."
+  },
+  {
+    "id": "N21",
+    "title": "1926 Census — Mary Hunt household, 6 Railway Street (Form A viewed)",
+    "date": "1926",
+    "kind": "Census",
+    "status": "Unlinked",
+    "source": "https://c26-api.nationalarchives.ie/api/census/image_c26/Railway%20Street_2749_0001_0027_0_00053.pdf",
+    "summary": "Mary Hunt, a widow recorded as born in India, and four children shared a room at 6 Railway Street. Patrick was 24; Annie worked for a Mrs Hunt at number 110. No record identifies this Patrick as Missy’s father or establishes Indian ancestry for Missy’s family.",
+    "additionalSources": [
+      {
+        "label": "National Archives census index",
+        "url": "https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=565354"
+      }
+    ]
+  },
+  {
+    "id": "N22",
+    "title": "Dublin Cemeteries Trust — Hunt burials returned by a Liberty House address search",
+    "date": "1960–1986",
+    "kind": "Burials",
+    "status": "Unlinked",
+    "source": "https://www.dctrust.ie/genealogy/search.html?firstname=Patrick&lastname=Hunt&address=Liberty&dod=1986&optionsDOD=0&cmspage=1",
+    "summary": "Dublin Cemeteries Trust address searches surfaced Glasnevin burials for Mary, Michael, Elizabeth, Patrick and Kathleen Hunt. The previews show only the district, not a shared grave or any relationships. Neither Patrick nor Kathleen is established as Missy’s parent.",
+    "additionalSources": [
+      {
+        "label": "Search burials: Mary Hunt",
+        "url": "https://www.dctrust.ie/genealogy/search.html?firstname=Mary&lastname=Hunt&address=Liberty&dod=1960&optionsDOD=0&cmspage=1"
+      },
+      {
+        "label": "Search burials: Michael Hunt",
+        "url": "https://www.dctrust.ie/genealogy/search.html?firstname=Michael&lastname=Hunt&address=Liberty&dod=1976&optionsDOD=0&cmspage=1"
+      },
+      {
+        "label": "Search burials: Elizabeth Hunt",
+        "url": "https://www.dctrust.ie/genealogy/search.html?firstname=Elizabeth&lastname=Hunt&address=Liberty&dod=1981&optionsDOD=0&cmspage=1"
+      },
+      {
+        "label": "Search burials: Kathleen Hunt",
+        "url": "https://www.dctrust.ie/genealogy/search.html?firstname=Kathleen&lastname=Hunt&address=Liberty&dod=1986&optionsDOD=0&cmspage=1"
+      }
+    ]
+  },
+  {
+    "id": "N23",
+    "title": "RIP.ie 507399 — Lolly (Catherine) Lee, née Hunt, died 7 February 2023",
+    "date": "2023",
+    "kind": "Death notice",
+    "status": "Unlinked",
+    "source": "https://rip.ie/death-notice/lolly-catherine-lee-artane-dublin-507399",
+    "summary": "The notice describes Lolly (Catherine) Lee, née Hunt, as ‘formerly of Liberty House’. The nickname, maiden name and address make her a candidate for Missy’s sister Lolly, but the notice does not name any siblings."
+  },
+  {
+    "id": "N24",
+    "title": "Dublin Cemeteries Trust 712261 — Patrick Hunt, died 1916 age 40",
+    "date": "1916",
+    "kind": "Burials",
+    "status": "Unlinked",
+    "source": "https://www.dctrust.ie/genealogy/search.html?firstname=Patrick&lastname=Hunt&address=&dod=1916&optionsDOD=0&cmspage=1",
+    "summary": "A Patrick Hunt died in 1916 aged 40. He is an unproved candidate for the older Patrick in the 1911 census; no address or relationship in the entry establishes the match."
   }
 ]

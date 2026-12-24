@@ -18,8 +18,8 @@ async function fixture(t) {
 test('the archive’s 12 scans and eight new census entries are complete and deduplicated', async () => {
   const records = await load('records')
   const ids = new Set(records.map(r => r.id))
-  assert.equal(ids.size, 65)
-  assert.equal(records.length, 65)
+  assert.equal(ids.size, 71)
+  assert.equal(records.length, 71)
   assert.equal(records.filter(r => /^N0[1-8]$/.test(r.id)).length, 8)
   assert.equal(records.filter(r => r.source.includes('cide-6837607')).length, 1)
   assert.ok(records.find(r => r.id === 'D19').image)
@@ -82,6 +82,24 @@ test('profile relationships resolve without cycles and do not infer James’s pa
   assert.equal(people.filter(p => p.parents.includes('P37')).length, 12)
   assert.equal(people.filter(p => p.parents.includes('P37') && p.parents.includes('P45')).length, 10)
   for (const id of ['P00', 'P01', 'P02', 'P32']) assert.equal(profiles.get(id).dates, 'Private')
+})
+
+test('the CF01 Hunt candidate is confined to the archive and an open mystery', async () => {
+  const records = new Map((await load('records')).map(r => [r.id, r]))
+  const people = await load('people')
+  const ids = Array.from({ length: 7 }, (_, i) => 'N' + (18 + i))
+  for (const id of ids) assert.equal(records.get(id).status, 'Unlinked')
+  const mystery = mysteries.find(m => m.records.includes('N23'))
+  assert.deepEqual(mystery.records, ids)
+  assert.match(mystery.text, /unproved candidate \(CF01\)/i)
+  assert.match(mystery.next, /Ask the family this Christmas/)
+  assert.ok(people.every(p => p.id !== 'CF01' && p.documents.every(id => !ids.includes(id))))
+  assert.ok(chapters.every(c => c.records.every(id => !ids.includes(id))))
+  assert.ok(!records.has('D03'))
+  assert.equal(records.get('N21').additionalSources.length, 1)
+  assert.equal(records.get('N22').additionalSources.length, 4)
+  assert.match(records.get('N23').summary, /formerly of Liberty House/)
+  assert.doesNotMatch(records.get('N23').summary, /hospital|children|grandchildren|funeral/i)
 })
 
 test('sync reads approved Markdown, JSON and CSV recursively, not unreviewed research', async t => {
