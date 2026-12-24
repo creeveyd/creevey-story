@@ -12,13 +12,13 @@
  <path d="M407 520c-61-45-8-91 59-111 49-15 42-46 21-75-25-36-5-76 45-111l95-38v385H423z" fill="#32493b"/>
  <path d="M407 520c-61-45-8-91 59-111 49-15 42-46 21-75-25-36-5-76 45-111l95-38" fill="none" stroke="#91aa96" stroke-opacity=".62"/>
  <g fill="none" stroke="#91aa96" stroke-opacity=".28"><path d="M491 514q72-13 122-64M516 532q72-13 122-64M475 489q72-13 122-64M526 380q59 14 106-38M515 350q59 14 106-38M531 322q53 9 101-46M543 294q53 9 101-46"/></g>
- <path d="M113 226Q154 255 183 324 Q264 341 341 295 Q400 262 473 266 Q465 217 461 165" fill="none" stroke="#e5ad69" stroke-width="2.5" stroke-dasharray="3 8" stroke-linecap="round"/>
+ <path d="M183 324 Q264 341 341 295 Q400 262 473 266 Q465 217 461 165" fill="none" stroke="#e5ad69" stroke-width="2.5" stroke-dasharray="3 8" stroke-linecap="round"/>
  <g stroke="#edc888" fill="#263b2e" stroke-width="2.2">
  <circle cx="113" cy="226" r="6"/><circle cx="183" cy="324" r="8"/><circle cx="473" cy="266" r="8"/><circle cx="461" cy="165" r="6"/>
  </g>
  <g fill="#f7e5be" font-family="Georgia,serif" font-size="19">
- <text x="57" y="206">Gilltown</text><text x="89" y="363">Coolearagh East</text>
- <text x="474" y="143" text-anchor="end">Cabra &amp; Glasnevin</text>
+ <text x="57" y="206">Gilltown · unlinked</text><text x="89" y="363">Coolearagh East</text>
+ <text x="474" y="143" text-anchor="end">Cabra</text>
  <text x="455" y="244" text-anchor="end">Marrowbone Lane</text>
  </g>
  <g fill="#a9baa9" font-family="monospace" font-size="12" letter-spacing="3">

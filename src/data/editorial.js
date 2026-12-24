@@ -1,58 +1,74 @@
+export const highlights = [
+  {target: 'chapter-II', label: '01 / Kildare', title: 'Ten children through the Famine years?', text: 'Records point to a large household in Coolearagh. The family reconstruction counts ten children, some still tentative.'},
+  {target: 'chapter-III', label: '02 / The Liberties', title: 'Nine people on Marrowbone Lane', text: 'Michael, Bridget and seven children fill the census page. The youngest, Christy, is just four months old.'},
+  {target: 'chapter-IV', label: '03 / Glasnevin', title: 'From grave digger to foreman', text: 'Michael Fleming worked at Glasnevin Cemetery. The family remembers his granddaughter Madge growing up near the Gravediggers pub.'},
+  {target: 'mystery-1', label: '04 / An open mystery', title: 'Six years old on his wedding day?', text: 'The address fits. The age doesn’t. An 1891 death entry puts the James in it at just six in 1832.'},
+]
+
 export const chapters = [
   {
-    id: 'I', date: '1788–1832', place: 'Gilltown · Clane', title: 'Before the gap',
-    subtitle: 'Kildare roots',
+    id: 'I', date: '1832', place: 'Clane · Co. Kildare', title: 'A wedding in Clane',
+    subtitle: 'James and Madge, the first couple we can trace',
     text: [
-      'On 9 December 1788, a priest recorded the baptism of Ann Creevy of Gilltown, daughter of Thomas Creevy and Margaret Langan. It is the earliest Creevy record found locally. It tells us the name was already here, not that these were James’s parents.',
-      'Then the surviving Clane registers go quiet for 1789–1825. On 5 November 1832, the name emerges again: James Creevy and Madge Behan marry in Clane. Later records call her Marcella. Their marriage gives no ages or parents. This is where our documented family story begins.',
-    ], records: ['D35', 'D29'], note: 'The missing years are a gap in the records, not a missing generation we can fill in.',
+      'On 5 November 1832, a priest in Clane wrote down two names: James Creevy and Madge Behan. Later baptism entries call her Marcella. Other clerks would spell the family name differently. This is the wedding from which we can trace the family forward.',
+      'The Creevy name appears in nearby Gilltown as early as 1788, in a baby’s baptism. Whether that household was kin is still an open question.',
+    ],
+    records: ['D29', 'D35'],
+    evidence: ['The Clane marriage register (National Library of Ireland, 04206/13, image 46, right) names no parents or ages. The witnesses appear to be William Creevy and James Norton; Norton is a provisional reading.', 'Ann Creevy’s baptism on 9 December 1788 names Thomas Creevy and Margaret Langan (Clane 04206/12, image 7, right). The surviving register has a gap from 1789 to 1825. No relationship to James has been established.'],
   },
   {
-    id: 'II', date: '1833–1865', place: 'Coolearagh East · Staplestown', title: 'A household in the famine years',
-    subtitle: 'Ten children in the Kildare family reconstruction',
+    id: 'II', date: '1833–1874', place: 'Coolearagh East · Staplestown', title: 'A household in the Famine years',
+    subtitle: 'Ten reconstructed children, two more possible',
     text: [
-      'The Clane parish baptisms trace the family through Staplestown and Coolera. Some entries are clear; others need careful reading. The ten-child reconstruction includes Margaret and Mary as strong leads and Michael, whose own baptism is still unidentified. Blackwood appears in the later marriages, across the same small network of townlands.',
-      'In 1853, Griffith’s Valuation puts James in Coolearagh East: plots 6A and 6B, with a house, an office and land, valued at £3 10s. It is the clearest view we have of the household after the Great Famine. On 18 February 1865, Marcella died there, aged 51. James registered her death.',
-      'In Clane, Mary Anne married Timothy Brien in 1870 and Catherine married Andrew Brereton in 1873; the civil entries strengthen both baptism matches. Timothy Creevey’s 1872 marriage to Anne Behan and Ellen Creevey’s 1874 marriage to Michael Mooney point toward the same household, but neither documents Marcella as their mother.',
-    ], records: ['D17', 'D16', 'A05', 'A07', 'A08', 'D13'], image: 'A08',
+      'The picture that emerges from the parish books is of a large family growing up through the Famine years. The tree places ten children with James and Marcella, including some likely matches that we can’t yet prove.',
+      'An 1853 valuation entry strongly linked to James lists a house, an office and land across two plots in Coolearagh East. Twelve years later Marcella died there, aged 51. James registered her death.',
+      'As the children grew up, their names turned up in marriage registers. Mary Anne married Timothy Brien in 1870; Catherine married Andrew Brereton in 1873. Another two marriages point to possible siblings, Timothy and Ellen.',
+    ],
+    records: ['D17', 'D16', 'D18', 'D31', 'A05', 'A07', 'A08', 'D13', 'D22'], image: 'A08',
+    evidence: ['Griffith’s Valuation, 1853, printed p. 123 and map sheet 13: plots 6A and 6B, under William Wilson. The £3 10s figure was a rateable valuation, not rent or proof of ownership. The Coolearagh East entry is a strong identity match, not certain.', 'The ten proposed children of James and Marcella include nine baptism matches and Michael, independently linked by his 1879 church marriage. The 1833 and 1835 baptisms of Margaret and Mary are strong leads. Mary Anne’s and Catherine’s marriage entries support their baptism identities rather than proving them outright.', 'The 1872 marriage of Timothy Creevey and the 1874 marriage of Ellen Creevey each name a father James of the local family cluster; neither names Marcella as mother. Ellen’s civil and church entries appear to differ by one day.'],
   },
   {
     id: 'III', date: '1879–1926', place: 'Marrowbone Lane · The Liberties', title: 'The move to Dublin',
     subtitle: 'Three addresses, one family trail',
     text: [
-      'When Michael Creevy and Teresa Connolly married at St Catherine’s on 15 June 1879, the civil register put them at 35 Marrowbone Lane. The church register gave Michael’s home as Clane and named his parents, James and Marcella of Staplestown. The two records together make the bridge from Kildare to Dublin.',
-      'In 1890 their son Michael Joseph was born at No. 3. The address shifts to No. 27 for the Michael who married Bridget Gray in 1911; Bridget was living on South Earl Street. The records make a strong match between the boy born in 1890 and the 1911 groom, though no document explicitly links the two.',
-      'By 1926, Michael and Bridget’s census return lists a household of nine, including seven children. The youngest, Christopher, is four months old. The family knew him as Christy.',
-    ], records: ['D11', 'D20', 'D08', 'D04', 'D00'], note: '35 Marrowbone Lane · 3 Marrowbone Lane · 27 Marrowbone Lane',
+      'Nine people fill the 1926 census return from Marrowbone Lane. On the last line is a baby, four months old. The census calls him Christopher. Around the family table he was Christy.',
+      'Wind back to 1879 and two registers tell the story of one wedding. Michael Creevy came from Clane; Teresa Connolly was living at No. 35 Marrowbone Lane. The church clerk wrote down the names of Michael’s parents in Kildare.',
+      'Their son Michael Joseph was born at No. 3 in 1890. At No. 27 in 1911, a Michael Creevey who very likely was that same boy gave his address when he married Bridget Gray of South Earl Street.',
+    ],
+    records: ['D00', 'D11', 'D20', 'D08', 'D04', 'N05', 'N06', 'N07'],
+    evidence: ['The 1879 civil entry (no. 95) gives both spouses at No. 35; the St Catherine’s Catholic entry (07140/07, image 51, p. 46, entry 87) gives Michael’s residence as Clane and his parents’ address as Staplestown. The two records concern the same wedding.', 'The 1890 birth and 1911 groom are a strong identity match based on the father and associated addresses, not an explicit cross-reference. The 1926 census lists seven children, including four-month-old Christopher on line nine.'],
   },
   {
     id: 'IV', date: '1920–2013', place: 'Cabra · Glasnevin · Whitehall', title: 'Four grandparent lines',
     subtitle: 'Christy, Madge, Bill and Missy',
     text: [
-      'Christy grew up around St Attracta Road, Cabra, and later lived on Dingle Road. The family remembers Madge Byrne growing up close to the Gravediggers in Glasnevin. Her parents, Peter Francis Byrne and Marcella Margaret Fleming, married in 1920. Marcella’s father Michael was foreman at Glasnevin Cemetery. The 1926 Prospect Square return shows the Byrne household, but Madge herself is not on that page.',
-      'On the other side of the tree are William “Bill” Lawlor, who worked for Aer Lingus, and Ellen “Missy” Hunt, remembered in Whitehall. They are buried together at Dardistown. Bill’s parents and the birth surname of Missy’s mother Catherine remain open questions.',
-    ], records: ['D00', 'D09', 'D01', 'D02'],
+      'The 1911 census gives Michael Fleming’s job in two words: grave digger. Nine years later, his daughter Marcella’s marriage register calls him foreman of Glasnevin Cemetery. The family remembers his granddaughter Madge growing up near the pub known as the Gravediggers.',
+      'Christy grew up around St Attracta Road, Cabra, and later lived on Dingle Road. On the other side of the tree, Bill Lawlor worked for Aer Lingus. The family remembers Bill and Missy Hunt in Whitehall; they are buried together at Dardistown.',
+    ],
+    records: ['N03', 'N04', 'D09', 'D01', 'D00', 'D02'],
+    evidence: ['The 1920 St Columba’s marriage names Peter Francis Byrne’s father John and Marcella Margaret Fleming’s father Michael. The same Tower View Cottages address strongly links Marcella to the 1901 Fleming census.', 'The 1926 Prospect Square census does not list Madge. Her place in the family is based on family recollection; Mary on the return is kept separate. The burial reference is a family copy; Bill’s parents and Missy’s mother’s birth surname are not known.'],
   },
   {
     id: 'V', date: '1962–present', place: 'Dublin · Today', title: 'The story we carry',
     subtitle: 'David, Maria and Daniel',
     text: [
-      'David and Maria bring the four branches together. Their memories gave Daniel guides to the archives: a brother who went to London, a pub near the cemetery, a family name spoken differently from the way a clerk put it down.',
-      'The records can take the family back to a wedding in Clane. The next pages are yours: a photograph with names on the back, a remembered address, or a story only someone at this table knows.',
-    ], records: [], note: 'Living relatives’ exact dates and private details are not shown in this edition.',
+      'A brother who went to London. A pub near the cemetery. Those were the clues David and Maria could pass down to Daniel: ordinary memories that helped put faces and places to the names in the records.',
+      'The records take the family back to a wedding in Clane. The next pages are yours: a photograph with names on the back, a remembered address, or a story only someone at this table knows.',
+    ],
+    records: [], evidence: ['The modern family relationships are based on family accounts. Living relatives’ exact dates and private details are not shown in this edition.'],
   },
 ]
 
 export const mysteries = [
-  {title: 'Who was James Creevy’s father?', text: 'The 1789–1825 Clane register gap spans the likely period of James’s birth. The 1891 death at 3 Marrowbone Lane is tempting, but the recorded age of 65 would make the deceased about six at the 1832 wedding. An 89-year-old Grand Canal lock keeper who died in 1888 is a separate, excluded candidate. None of these records establishes James’s parents.', next: 'Compare neighbouring parish registers, estate records and witnesses without assuming kinship.', records: ['D29', 'D12', 'A12', 'D35']},
-  {title: 'Where do the Byrne and Fleming lines lead?', text: 'The 1920 marriage names John Byrne and Michael Fleming as fathers. The Fleming address links to the 1901 household; possible Wicklow roots remain to be documented.', next: 'Follow each line back from verified Dublin addresses, comparing occupations and witness names.', records: ['D09', 'D01']},
+  {title: 'Who was James Creevy’s father?', text: 'The 1789–1825 Clane register gap spans the likely period of James’s birth. The 1891 death at 3 Marrowbone Lane is tempting, but the recorded age of 65 would make the deceased about six at the 1832 wedding. An 89-year-old Grand Canal lock keeper who died in 1888 is a separate, excluded candidate. None of these records establishes James’s parents.', next: 'Compare neighbouring parish registers, estate records and witnesses without assuming kinship.', records: ['D29', 'D12', 'D19', 'D35']},
+  {title: 'Can we trace the Byrnes and Flemings beyond Dublin?', text: 'The 1901 and 1911 returns record Wicklow as Michael Fleming’s county of birth; his wife Bridget is recorded as Wicklow-born in 1901. The 1901 return puts John Byrne’s birth in Co. Kildare. Their exact birthplaces and earlier generations remain open. Lizzie Byrne may have been Peter’s stepmother; his birth entry is needed to establish his mother.', next: 'Identify their home parishes and look for Peter’s birth registration.', records: ['D09', 'N01', 'N02', 'N03', 'N04']},
   {title: 'Who were Bill Lawlor’s parents?', text: 'The Dardistown entry identifies Bill but not his parents. A family recollection of later addresses is not enough to choose a birth registration.', next: 'Compare Lawlor and Lalor birth entries and look for a repeated maternal surname and a corroborating marriage.', records: ['D02']},
   {title: 'What was Catherine Hunt’s birth surname?', text: 'The family remembers Catherine Hunt as Missy’s mother. The Railway Street household headed by India-born Mary Hunt is unlinked. The presence of a Patrick Hunt there does not establish a relationship or Indian ancestry.', next: 'Look for Missy’s civil birth entry and a corroborating marriage for Patrick and Catherine.', records: ['D03']},
 ]
 
 export const locations = [
   ['Gilltown', 53.33222, -6.78972, 'Kildare', 'Ann Creevy’s 1788 baptism names Gilltown. It is evidence of an early Creevy household, not a link to James.', 'D35'],
-  ['Coolearagh East', 53.30083, -6.81306, 'Kildare', 'Griffith’s Valuation puts James Creevy here in 1853. The pin identifies the townland area, not the exact plots.', 'D17'],
+  ['Coolearagh East', 53.30083, -6.81306, 'An 1853 Griffith’s Valuation entry is strongly linked to James Creevy. The pin identifies the townland area, not the exact plots.', 'D17'],
   ['Staplestown', 53.32806, -6.76806, 'Kildare', 'The 1879 church marriage names Staplestown as the address of Michael’s parents.', 'D20'],
   ['Clane', 53.29118, -6.68611, 'Kildare', 'James and Madge married here in 1832. The parish register is the source for many of the children’s baptisms.', 'D29'],
   ['Blackwood', 53.29778, -6.805, 'Kildare', 'The Brien, Brereton, Behan and Mooney marriages tie Blackwood to the Coolearagh network.', 'A08'],

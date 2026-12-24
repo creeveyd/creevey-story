@@ -4,7 +4,7 @@ import { once } from 'node:events'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import test from 'node:test'
-import { chapters, locations, mysteries } from '../src/data/editorial.js'
+import { chapters, highlights, locations, mysteries } from '../src/data/editorial.js'
 import { createAppServer } from '../server.mjs'
 import { readApprovedUpdates } from './sync-memory.mjs'
 
@@ -15,11 +15,15 @@ async function fixture(t) {
   return dir
 }
 
-test('the archive’s 12 scans and 37 core entries are complete and correctly cross-referenced', async () => {
+test('the archive’s 12 scans and eight new census entries are complete and deduplicated', async () => {
   const records = await load('records')
   const ids = new Set(records.map(r => r.id))
-  assert.equal(ids.size, 49)
-  assert.equal(records.length, 49)
+  assert.equal(ids.size, 56)
+  assert.equal(records.length, 56)
+  assert.equal(records.filter(r => /^N0[1-8]$/.test(r.id)).length, 8)
+  assert.equal(records.filter(r => r.source.includes('cide-6837607')).length, 1)
+  assert.ok(records.find(r => r.id === 'D19').image)
+  for (const id of ['D06', 'D17', 'D18', 'D30']) assert.equal(records.find(r => r.id === id).status, 'Strong Lead')
   assert.equal(records.filter(r => r.image).length, 12)
   for (const r of records.filter(r => r.image)) {
     const bytes = await readFile(new URL('../public/' + r.image, import.meta.url))
@@ -29,6 +33,9 @@ test('the archive’s 12 scans and 37 core entries are complete and correctly cr
   }
   for (const page of [...chapters, ...mysteries]) for (const id of page.records) assert.ok(ids.has(id), id)
   for (const { record } of locations) if (record) assert.ok(ids.has(record), record)
+  for (const chapter of chapters) assert.ok(chapter.evidence.length)
+  const targets = new Set([...chapters.map(chapter => 'chapter-' + chapter.id), ...mysteries.map((_, i) => 'mystery-' + (i + 1))])
+  for (const item of highlights) assert.ok(targets.has(item.target))
 })
 
 test('profile relationships resolve without cycles and do not infer James’s parents', async () => {
@@ -43,11 +50,16 @@ test('profile relationships resolve without cycles and do not infer James’s pa
   for (const p of people) {
     walk(p.id)
     for (const id of p.siblings) assert.ok(profiles.has(id) && id !== p.id, id)
+    for (const id of p.associatedPeople ?? []) assert.ok(profiles.has(id) && !p.parents.includes(id), id)
     for (const id of p.provisionalParents) assert.ok(p.parents.includes(id), id)
     for (const id of p.documents) assert.ok(records.has(id), id)
   }
   assert.deepEqual(profiles.get('P37').parents, [])
-  assert.deepEqual(profiles.get('P56').provisionalParents, ['P37'])
+  assert.deepEqual(profiles.get('P58').provisionalParents, ['P37'])
+  assert.equal(profiles.get('P31').status, 'Strong Lead')
+  assert.deepEqual(profiles.get('P09').associatedPeople, ['P56'])
+  assert.equal(people.filter(p => p.parents.includes('P37')).length, 12)
+  assert.equal(people.filter(p => p.parents.includes('P37') && p.parents.includes('P45')).length, 10)
   for (const id of ['P00', 'P01', 'P02', 'P32']) assert.equal(profiles.get(id).dates, 'Private')
 })
 
@@ -82,6 +94,7 @@ test('production serves the app, SPA fallback, HEAD and meaningful error statuse
   await Promise.all([
     writeFile(join(dir, 'index.html'), '<title>Creevey Story</title>'),
     writeFile(join(dir, 'icon.svg'), '<svg/>'),
+    writeFile(join(dir, 'chapter.jpg'), 'photo'),
   ])
   const server = createAppServer(dir)
   server.listen(0, '127.0.0.1')
@@ -96,6 +109,7 @@ test('production serves the app, SPA fallback, HEAD and meaningful error statuse
   const head = await fetch(base + '/icon.svg', { method: 'HEAD' })
   assert.equal(head.headers.get('content-type'), 'image/svg+xml')
   assert.equal(await head.text(), '')
+  assert.equal((await fetch(base + '/chapter.jpg', { method: 'HEAD' })).headers.get('content-type'), 'image/jpeg')
   assert.equal((await fetch(base + '/missing.png')).status, 404)
   assert.equal((await fetch(base + '/%ZZ')).status, 400)
   assert.equal((await fetch(base, { method: 'POST' })).status, 405)

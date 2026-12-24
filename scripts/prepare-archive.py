@@ -54,7 +54,7 @@ def sections(content, prefix):
 
 def gather_core(content):
     table = content.split("Full document catalogue", 1)[1].split("Complete family profile", 1)[0]
-    strong = {"D05", "D08", "D13", "D17", "D22", "D25", "D27", "D31", "D34", "D33"}
+    strong = {"D05", "D06", "D08", "D13", "D17", "D18", "D22", "D25", "D27", "D30", "D31", "D34", "D33"}
     exclusions = {"D03": "Unlinked", "D10": "Unresolved", "D12": "Unresolved", "D19": "Excluded",
                   "D23": "Unlinked", "D24": "Unlinked", "D28": "Unlinked", "D32": "Unlinked", "D35": "Unlinked"}
     results = []
@@ -89,6 +89,10 @@ def gather_people(content):
     for id_, name, body in sections(table, "P"):
         if id_ == "P08":
             body = body.replace("Also known as: Bridget\nCreevey.", "Also known as: Bridget Creevey.", 1)
+        if id_ == "P36":
+            body = body.replace("Also known as: Catherine\nGray.", "Also known as: Catherine Gray.", 1)
+        if id_ == "P45":
+            body = body.replace("Also known as:\nMadge Behan", "Also known as: Madge Behan", 1)
         header, body = body.split("\n", 1)
         dates, relation, status, branch = header.split(" | ")
         branch, _, aliases = branch.partition(". Also known as: ")
@@ -105,20 +109,21 @@ def gather_people(content):
         if id_ == "P53":
             bio = bio.replace("Later marriage identity not yet proved.", "The 1873 civil marriage to Andrew Brereton (A08) names her father James and residence Coolera, strongly supporting this identity.")
         if id_ == "P47":
+            bio = bio.replace(" Her later life is unknown.", "")
             bio += " The 1870 civil marriage to Timothy Brien (A05) names her father James and residence Coolera, strongly supporting the match."
         if id_ == "P03":
             bio = "Christy was the youngest of seven children on the 1926 census page. The family remembers him growing up on St Attracta Road with his brother Paddy. Later records associate him with Dingle Road, Cabra. The birth index confirms his birth date and gives Gray as his mother’s birth surname; the original image is unavailable."
         parents = re.findall(r"\bP\d\d\b", parents[1]) if parents else []
         siblings = [s for s in re.findall(r"\bP\d\d\b", siblings[1]) if s != id_] if siblings else []
         docs = re.findall(r"\bD\d\d\b", docs[1]) if docs else []
-        status = "Confirmed" if id_ == "P31" else status.title()
+        status = "Strong Lead" if id_ == "P31" else status.title()
         provisional = {"P07": ["P33", "P34"], "P08": ["P36"], "P10": ["P44"], "P35": ["P39"], "P36": ["P40"]}
         people.append(dict(id=id_, name=name, dates=dates, relation=relation, status=status,
                            branch=branch.rstrip("."), aliases=aliases.rstrip("."), bio=bio, parents=parents,
                            provisionalParents=parents if status == "Strong Lead" else provisional.get(id_, []),
                            siblings=siblings, documents=list(dict.fromkeys(docs + extra_docs.get(id_, [])))))
     for id_, name, dates, bio, documents in [
-        ("P56", "Timothy Creevey", "Married 26 May 1872", "Timothy married Anne Behan in Clane. The civil record names his father as James Creevey and gives his residence as Coolera. Marcella is not named; both the family assignment and sibling relationships remain provisional.", ["A07"]),
+        ("P58", "Timothy Creevey", "Married 26 May 1872", "Timothy married Anne Behan in Clane. The civil record names his father as James Creevey and gives his residence as Coolera. Marcella is not named; both the family assignment and sibling relationships remain provisional.", ["A07"]),
         ("P57", "Ellen Creevey", "Married 20 Apr 1874 (civil date)", "Ellen of Coolera married Michael Mooney of Blackwood. The civil record names her father as James Creevey, farmer. The church register corroborates her address but does not name her parents. Her assignment to this household remains provisional.", ["D13", "D22"]),
     ]:
         people.append(dict(id=id_, name=name, dates=dates, relation="Possible great-great-grandfather’s sibling", status="Strong Lead",
@@ -127,15 +132,56 @@ def gather_people(content):
     return people
 
 
+def census_supplement(folder, people):
+    research = json.loads((folder / "tree.json").read_text())
+    updates = {p["id"]: p for p in research["people"]}
+    by_id = {p["id"]: p for p in people}
+    profiles = {
+        "P09": (["N01", "N02", "D09", "D01"], "A Dublin-born bricklayer, Peter appears aged 12 in 1901 and 22 in 1911 at Royal Canal Bank. His 1920 marriage to Marcella at St Columba’s names his father John, and the 1926 return records him working for the Board of Works. Elizabeth Byrne may be his stepmother; his birth registration is needed."),
+        "P10": (["N03", "N04", "D09", "D01"], "The Dublin-born Marcella was 13 at 3 Tower View Cottages in 1901, an address also given in her 1920 marriage to Peter Francis Byrne. The marriage names her father Michael Fleming; Bridget, his wife in 1901, is a strong candidate for Marcella’s mother."),
+        "P31": (["N03", "N04", "D09", "D01"], "The 1901 and 1911 Fleming censuses list a Bridget, about 11 and 19. Bridget Mary Fleming witnessed Marcella’s wedding, and the 1926 census records a Bridget as Peter’s sister-in-law. These are strong clues, not proof all entries name the same woman."),
+        "P35": (["N05", "N06", "N07", "D04", "D06"], "A Dublin-born labourer at 10 South Earl Street, Robert was 46 in 1901 and 56 in 1911. The 1911 marriage names Robert Gray as Bridget’s father. A widowed Robert Gray at Earl Street South in 1926 is a strong match."),
+        "P36": (["N05", "N06", "D05", "D06"], "The 1901 and 1911 returns list Dublin-born Catherine Gray at South Earl Street, aged 44 and 52; the latter reports nine children born and six living. Robert Gray married Catherine Thorpe at St Catherine’s in 1879. She is a strong match for Bridget’s mother, not conclusively proved."),
+        "P42": (["N01", "N02", "D09"], "The 1901 return records John Byrne, 36, a bricklayer born in Co. Kildare, at 35 Royal Canal Bank with Elizabeth and children including Peter. The address and occupation support the match to the father named on Peter’s 1920 marriage."),
+        "P43": (["N03", "N04", "D09", "N08"], "Born in Co. Wicklow, Michael was a general labourer aged 40 in 1901 and a grave digger aged 49 in 1911. The 1920 marriage of his daughter Marcella names him as foreman of Glasnevin Cemetery."),
+        "P44": (["N03", "N04"], "Bridget, wife of Michael Fleming in the 1901 household, was 50 and born in Co. Wicklow. She is a strong candidate for Marcella’s mother. The 1911 return names Sarah as Michael’s wife; Bridget’s maiden name and death date still need independent evidence."),
+        "P56": (["N01", "N02"], "Elizabeth, from Navan, Co. Meath, was 34 in 1901; the likely same Lizzie was recorded as 36 in 1911. Her 1911 return reports 13 years married, but Peter was 22. This suggests she could be Peter’s stepmother, not his biological mother; a birth registration is needed."),
+    }
+    by_id["P56"] = dict(id="P56", name=updates["P56"]["name"], relation="Possible great-great-grandmother or stepmother",
+                       status="Strong Lead", branch="Byrne", aliases="Lizzie", parents=[], siblings=[], provisionalParents=[])
+    people.append(by_id["P56"])
+    by_id["P09"]["parents"] = ["P42"]
+    by_id["P09"]["associatedPeople"] = ["P56"]
+    by_id["P10"]["siblings"] = ["P31"]
+    by_id["P31"]["siblings"] = ["P10"]
+    for id_, (docs, bio) in profiles.items():
+        updated = updates.get(id_, {})
+        born = "c. 1890–92" if id_ == "P31" else updated["born"].replace("-", "–")
+        age = f"Born {born}"
+        if "birthplace" in updated:
+            age += f" · {updated['birthplace']}"
+        by_id[id_].update(dates=age, bio=bio, documents=docs)
+    by_id["P08"]["documents"] += ["N05", "N06"]
+    records = json.loads((folder / "evidence.json").read_text())["new_records"]
+    return [dict(id=r["id"], title=r["title"], date=r["title"].split()[0], kind="Census",
+                 status="Strong Lead" if r["id"] in {"N02", "N07", "N08"} else "Confirmed",
+                 source=r["url"], summary=r["summary"]) for r in records]
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("report", type=Path, help="Extracted core report text (pdftotext)")
     parser.add_argument("addendum", type=Path, help="Extracted addendum folder")
+    parser.add_argument("research", type=Path, help="Research folder containing tree.json and evidence.json")
     args = parser.parse_args()
     report = args.report.read_text()
     report = re.sub(r"\s*--- PAGE BREAK ---\s*Creevey family evidence report[^\n]*\n\d+\n", "\n", report)
-    records = gather_addendum(args.addendum) + gather_core(report)
+    addendum = gather_addendum(args.addendum)
+    records = [r for r in addendum if r["id"] != "A12"] + gather_core(report)
+    lock_keeper = next(r for r in records if r["id"] == "D19")
+    lock_keeper.update(image=addendum[-1]["image"])
     people = gather_people(report)
+    records += census_supplement(args.research, people)
     DATA.mkdir(parents=True, exist_ok=True)
     for name, data in [("records", records), ("people", people)]:
         (DATA / f"{name}.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")

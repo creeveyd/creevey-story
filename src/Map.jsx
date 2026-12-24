@@ -6,10 +6,8 @@ import { locations } from './data/editorial'
 
 const regions = ['All places', 'Kildare', 'The Liberties', 'North Dublin']
 const points = locations.map(({ lat, lon }) => [lat, lon])
-const routes = [
-  [1, 7, 11, 12],
-  [7, 10, 13, 14],
-]
+const route = [1, 7, 11, 12]
+const overviewPins = new Set([1, 3, 7, 10, 13, 14])
 
 export function MigrationMap({ openRecord }) {
   const surface = useRef(null)
@@ -22,15 +20,13 @@ export function MigrationMap({ openRecord }) {
   useEffect(() => {
     const map = L.map(surface.current, { scrollWheelZoom: false })
     mapRef.current = map
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 19,
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>',
     }).addTo(map)
-    for (const route of routes) {
-      L.polyline(route.map(i => points[i]), { color: '#9a722e', weight: 3, dashArray: '7 8', interactive: false }).addTo(map)
-    }
+    L.polyline(route.map(i => points[i]), { color: '#9a722e', weight: 3, dashArray: '7 8', interactive: false }).addTo(map)
     markers.current = locations.map(({ name }, i) => L.marker(points[i], {
-      icon: L.divIcon({ className: 'map-marker', iconSize: [18, 18] }),
+      icon: L.divIcon({ className: 'map-marker', iconSize: [12, 12] }),
       title: name, alt: name,
     }).addTo(map).bindTooltip(name).on('click', () => setSelected(i)))
     const resize = new ResizeObserver(() => map.invalidateSize())
@@ -43,10 +39,10 @@ export function MigrationMap({ openRecord }) {
     if (!map) return
     const indices = locations.flatMap((l, i) => region === regions[0] || l.region === region ? [i] : [])
     markers.current.forEach((marker, i) => {
-      if (indices.includes(i)) marker.addTo(map)
+      if (indices.includes(i) && (region !== regions[0] || overviewPins.has(i))) marker.addTo(map)
       else marker.remove()
     })
-    map.fitBounds(indices.map(i => points[i]), { padding: [35, 35], maxZoom: 14 })
+    map.fitBounds(indices.map(i => points[i]), { padding: [44, 44], maxZoom: 16 })
   }, [region])
 
   useEffect(() => {
@@ -72,11 +68,14 @@ export function MigrationMap({ openRecord }) {
         </div>
         <div className="map-places" aria-label="Places on the map">
           {locations.map((l, i) => (region === regions[0] || l.region === region) && (
-            <button key={l.name} aria-pressed={i === selected} onClick={() => setSelected(i)}><MapPin size={14} />{l.name}</button>
+            <button key={l.name} aria-pressed={i === selected} onClick={() => {
+              setSelected(i)
+              if (region === regions[0] && !overviewPins.has(i)) setRegion(l.region)
+            }}><MapPin size={14} />{l.name}</button>
           ))}
         </div>
       </div>
     </div>
-    <p className="map-note">Pins indicate locality or street centres. The dashed line connects places in the family’s migration story; it does not show an exact journey.</p>
+    <p className="map-note">Choose a region to see every pin up close. The dashed line follows the Creevey branch only; it does not show an exact journey. Pins mark localities or street centres.</p>
   </>
 }

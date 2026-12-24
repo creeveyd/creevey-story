@@ -190,36 +190,44 @@
     "siblings": [],
     "documents": [
       "D04",
-      "D05"
+      "D05",
+      "N05",
+      "N06"
     ]
   },
   {
     "id": "P09",
     "name": "Peter Francis Byrne",
-    "dates": "Born c. 1891",
+    "dates": "Born c. 1889 · Dublin City",
     "relation": "Great-grandfather",
     "status": "Record + Family",
     "branch": "Byrne",
     "aliases": "",
-    "bio": "Peter was a bricklayer employed by the Board of Works. He signed the household return for Prospect Square in Glasnevin. The family connects this household to Madge through Michael John, remembered as Mick. Married Marcella Margaret Fleming 8 July 1920 at St Columba’s. Marriage records his occupation as builder, address 35 Royal Canal Phibsborough, and father John Byrne, builder.",
+    "bio": "A Dublin-born bricklayer, Peter appears aged 12 in 1901 and 22 in 1911 at Royal Canal Bank. His 1920 marriage to Marcella at St Columba’s names his father John, and the 1926 return records him working for the Board of Works. Elizabeth Byrne may be his stepmother; his birth registration is needed.",
     "parents": [
       "P42"
     ],
     "provisionalParents": [],
     "siblings": [],
     "documents": [
-      "D09"
+      "N01",
+      "N02",
+      "D09",
+      "D01"
+    ],
+    "associatedPeople": [
+      "P56"
     ]
   },
   {
     "id": "P10",
     "name": "Marcella Margaret Fleming",
-    "dates": "Born c. 1892",
+    "dates": "Born c. 1888 · Dublin",
     "relation": "Great-grandmother",
     "status": "Record + Family",
     "branch": "Byrne",
     "aliases": "Marcella Byrne",
-    "bio": "Married Peter Francis Byrne 8 July 1920 at St Columba’s. The marriage gives 3 Tower View Cottages, her occupation as housekeeper, and father Michael Fleming, foreman Glasnevin Cemetery. That address strongly links the 1901 Fleming household. Bridget Mary Fleming was a witness; the 1926 return calls Bridget a sister-in-law of Peter.",
+    "bio": "The Dublin-born Marcella was 13 at 3 Tower View Cottages in 1901, an address also given in her 1920 marriage to Peter Francis Byrne. The marriage names her father Michael Fleming; Bridget, his wife in 1901, is a strong candidate for Marcella’s mother.",
     "parents": [
       "P43",
       "P44"
@@ -227,9 +235,14 @@
     "provisionalParents": [
       "P44"
     ],
-    "siblings": [],
+    "siblings": [
+      "P31"
+    ],
     "documents": [
-      "D09"
+      "N03",
+      "N04",
+      "D09",
+      "D01"
     ]
   },
   {
@@ -667,18 +680,22 @@
   {
     "id": "P31",
     "name": "Bridget Fleming",
-    "dates": "Born c. 1893",
+    "dates": "Born c. 1890–92",
     "relation": "Peter’s sister-in-law",
-    "status": "Confirmed",
+    "status": "Strong Lead",
     "branch": "Fleming",
     "aliases": "",
-    "bio": "The Prospect Square return calls Bridget a sister-in-law of Peter Byrne. She was single and worked as a domestic servant. A sister of Peter’s wife is a plausible reading, but the form does not explicitly identify her as Marcella’s sister. Bridget Mary Fleming witnessed Marcella’s 1920 marriage; plausibly the same Bridget and Marcella’s sister, pending corroboration.",
+    "bio": "The 1901 and 1911 Fleming censuses list a Bridget, about 11 and 19. Bridget Mary Fleming witnessed Marcella’s wedding, and the 1926 census records a Bridget as Peter’s sister-in-law. These are strong clues, not proof all entries name the same woman.",
     "parents": [],
     "provisionalParents": [],
-    "siblings": [],
+    "siblings": [
+      "P10"
+    ],
     "documents": [
-      "D01",
-      "D09"
+      "N03",
+      "N04",
+      "D09",
+      "D01"
     ]
   },
   {
@@ -748,12 +765,12 @@
   {
     "id": "P35",
     "name": "Robert Gray",
-    "dates": "Dates unknown",
+    "dates": "Born c. 1855 · Dublin City",
     "relation": "Great-great-grandfather",
     "status": "Record + Family",
     "branch": "Creevey",
     "aliases": "",
-    "bio": "Bridget’s 1911 marriage names him as her father, a labourer. Her likely birth record names Robert and Catherine Thorpe at 10 Earl Street. The 1879 marriage is a strong match.",
+    "bio": "A Dublin-born labourer at 10 South Earl Street, Robert was 46 in 1901 and 56 in 1911. The 1911 marriage names Robert Gray as Bridget’s father. A widowed Robert Gray at Earl Street South in 1926 is a strong match.",
     "parents": [
       "P39"
     ],
@@ -762,18 +779,22 @@
     ],
     "siblings": [],
     "documents": [
+      "N05",
+      "N06",
+      "N07",
+      "D04",
       "D06"
     ]
   },
   {
     "id": "P36",
     "name": "Catherine Thorpe",
-    "dates": "Dates unknown",
+    "dates": "Born c. 1857–1859 · Dublin City",
     "relation": "Possible great-great-grandmother",
     "status": "Strong Lead",
     "branch": "Creevey",
-    "aliases": "Catherine",
-    "bio": "Gray. Named in Bridget’s likely 1889 birth as Catherine Gray formerly Thorpe. Married Robert Gray at St Catherine’s on 15 February 1879. The link depends on confirming Bridget’s birth identity.",
+    "aliases": "Catherine Gray",
+    "bio": "The 1901 and 1911 returns list Dublin-born Catherine Gray at South Earl Street, aged 44 and 52; the latter reports nine children born and six living. Robert Gray married Catherine Thorpe at St Catherine’s in 1879. She is a strong match for Bridget’s mother, not conclusively proved.",
     "parents": [
       "P40"
     ],
@@ -782,7 +803,10 @@
     ],
     "siblings": [],
     "documents": [
-      "D05"
+      "N05",
+      "N06",
+      "D05",
+      "D06"
     ]
   },
   {
@@ -877,48 +901,56 @@
   {
     "id": "P42",
     "name": "John Byrne",
-    "dates": "Dates unknown",
+    "dates": "Born c. 1865 · Co. Kildare",
     "relation": "Great-great-grandfather",
     "status": "Record + Family",
     "branch": "Byrne",
     "aliases": "",
-    "bio": "Builder; named as Peter Francis Byrne’s father in the 1920 marriage.",
+    "bio": "The 1901 return records John Byrne, 36, a bricklayer born in Co. Kildare, at 35 Royal Canal Bank with Elizabeth and children including Peter. The address and occupation support the match to the father named on Peter’s 1920 marriage.",
     "parents": [],
     "provisionalParents": [],
     "siblings": [],
     "documents": [
+      "N01",
+      "N02",
       "D09"
     ]
   },
   {
     "id": "P43",
     "name": "Michael Fleming",
-    "dates": "Dates unknown",
+    "dates": "Born c. 1861–1862 · Co. Wicklow",
     "relation": "Great-great-grandfather",
     "status": "Record + Family",
     "branch": "Fleming",
     "aliases": "",
-    "bio": "Foreman of Glasnevin Cemetery, named as Marcella’s father in her 1920 marriage. Earlier 1901 census notes show Michael and wife Bridget from Wicklow at 3 Tower View Cottages, matching Marcella’s marriage address.",
+    "bio": "Born in Co. Wicklow, Michael was a general labourer aged 40 in 1901 and a grave digger aged 49 in 1911. The 1920 marriage of his daughter Marcella names him as foreman of Glasnevin Cemetery.",
     "parents": [],
     "provisionalParents": [],
     "siblings": [],
     "documents": [
-      "D09"
+      "N03",
+      "N04",
+      "D09",
+      "N08"
     ]
   },
   {
     "id": "P44",
     "name": "Bridget Fleming",
-    "dates": "Dates unknown",
+    "dates": "Born c. 1851 · Co. Wicklow",
     "relation": "Possible great-great-grandmother",
     "status": "Strong Lead",
     "branch": "Fleming",
     "aliases": "",
-    "bio": "Earlier 1901 household notes identify Bridget, wife of Michael Fleming from Wicklow, at 3 Tower View Cottages. Matching marriage address supports the household; still corroborate Marcella’s birth and mother’s maiden name.",
+    "bio": "Bridget, wife of Michael Fleming in the 1901 household, was 50 and born in Co. Wicklow. She is a strong candidate for Marcella’s mother. The 1911 return names Sarah as Michael’s wife; Bridget’s maiden name and death date still need independent evidence.",
     "parents": [],
     "provisionalParents": [],
     "siblings": [],
-    "documents": []
+    "documents": [
+      "N03",
+      "N04"
+    ]
   },
   {
     "id": "P45",
@@ -926,9 +958,9 @@
     "dates": "c. 1813–14 – 18 Feb 1865",
     "relation": "Great-great-great-grandmother",
     "status": "Record + Family",
-    "branch": "Creevey. Also known as:",
-    "aliases": "",
-    "bio": "Madge Behan · Marcella Crevey. Michael’s original 1879 church marriage names his mother Marcella, deceased, and father James of Staplestown. Earlier Clane baptisms of their children give her maiden surname Behan. The civil death register records Marcella Crevey, 51, wife of James, dying of influenza after 15 days in Coolearagh; James was present and registered the death. Her own parents remain unknown. Her daughter Marcella’s 1836 baptism is the earliest unequivocal baptism found so far and specifically records the mother’s maiden name. Her original Catholic marriage on 5 November 1832 records her as Madge Behan, wife of James Creevy. Witnesses William Creevy and James Norton.",
+    "branch": "Creevey",
+    "aliases": "Madge Behan · Marcella Crevey",
+    "bio": "Michael’s original 1879 church marriage names his mother Marcella, deceased, and father James of Staplestown. Earlier Clane baptisms of their children give her maiden surname Behan. The civil death register records Marcella Crevey, 51, wife of James, dying of influenza after 15 days in Coolearagh; James was present and registered the death. Her own parents remain unknown. Her daughter Marcella’s 1836 baptism is the earliest unequivocal baptism found so far and specifically records the mother’s maiden name. Her original Catholic marriage on 5 November 1832 records her as Madge Behan, wife of James Creevy. Witnesses William Creevy and James Norton.",
     "parents": [],
     "provisionalParents": [],
     "siblings": [],
@@ -963,7 +995,7 @@
     "status": "Strong Lead",
     "branch": "Creevey",
     "aliases": "",
-    "bio": "Clane baptism records James Creevy and Marcella Behan, Coolearagh; child’s first letters are obscured but the name appears to be Maryanne. Sponsors William and Rose Dunne. Her later life is unknown. The 1870 civil marriage to Timothy Brien (A05) names her father James and residence Coolera, strongly supporting the match.",
+    "bio": "Clane baptism records James Creevy and Marcella Behan, Coolearagh; child’s first letters are obscured but the name appears to be Maryanne. Sponsors William and Rose Dunne. The 1870 civil marriage to Timothy Brien (A05) names her father James and residence Coolera, strongly supporting the match.",
     "parents": [
       "P37",
       "P45"
@@ -1234,7 +1266,7 @@
     ]
   },
   {
-    "id": "P56",
+    "id": "P58",
     "name": "Timothy Creevey",
     "dates": "Married 26 May 1872",
     "relation": "Possible great-great-grandfather’s sibling",
@@ -1272,6 +1304,23 @@
     "documents": [
       "D13",
       "D22"
+    ]
+  },
+  {
+    "id": "P56",
+    "name": "Elizabeth (Lizzie) Byrne",
+    "relation": "Possible great-great-grandmother or stepmother",
+    "status": "Strong Lead",
+    "branch": "Byrne",
+    "aliases": "Lizzie",
+    "parents": [],
+    "siblings": [],
+    "provisionalParents": [],
+    "dates": "Born c. 1867–1875 · Navan, Co. Meath",
+    "bio": "Elizabeth, from Navan, Co. Meath, was 34 in 1901; the likely same Lizzie was recorded as 36 in 1911. Her 1911 return reports 13 years married, but Peter was 22. This suggests she could be Peter’s stepmother, not his biological mother; a birth registration is needed.",
+    "documents": [
+      "N01",
+      "N02"
     ]
   }
 ]

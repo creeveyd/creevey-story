@@ -110,16 +110,6 @@
     "image": "records/1877-rose-7752539.png"
   },
   {
-    "id": "A12",
-    "title": "James McCreevy, canal lock keeper",
-    "date": "31 Oct 1888",
-    "kind": "Death",
-    "status": "Excluded",
-    "summary": "The 89-year-old lock keeper’s death was registered in March 1889. He is not accepted as James Creevy of Coolearagh; this is the same death as D19.",
-    "source": "https://www.irishgenealogy.ie/view/?record_id=cide-6837607",
-    "image": "records/1889-james-6837607.png"
-  },
-  {
     "id": "D00",
     "title": "Marrowbone Lane",
     "date": "1926",
@@ -180,7 +170,7 @@
     "kind": "Marriage",
     "summary": "Entry 32, St Catherine’s. Fathers read provisionally as Thomas Gray (deceased) and Andrew Thorpe; both labourers.",
     "source": "https://www.irishgenealogy.ie/view/?record_id=cima-2650429",
-    "status": "Confirmed"
+    "status": "Strong Lead"
   },
   {
     "id": "D07",
@@ -288,7 +278,7 @@
     "kind": "Baptism",
     "summary": "Clane microfilm 04206/14 page 11, right-hand page. Child appears to be Maryanne (initial letters hidden by an overlapping leaf); parents clearly James Creevy and Marcella Behan, Coolearagh, sponsors William and Rose Dunne. The visible word Michael at far left is on a separate underlying page, not the child in this entry. This is not Michael’s baptism.",
     "source": "https://registers.nli.ie/pages/vtls000634562_011",
-    "status": "Confirmed"
+    "status": "Strong Lead"
   },
   {
     "id": "D19",
@@ -297,7 +287,8 @@
     "kind": "Death",
     "summary": "Entry 143, Rathmore, Naas district. James McCreevy, widower, aged 89, lock keeper, 14th Lock Grand Canal, died of paralysis. Kate McCreevy of same address present at death. Registered 13 March 1889. Age, occupation and place distinguish him from James who died in Dublin in 1891; no established relationship to the Kildare farmer.",
     "source": "https://www.irishgenealogy.ie/view/?record_id=cide-6837607",
-    "status": "Excluded"
+    "status": "Excluded",
+    "image": "records/1889-james-6837607.png"
   },
   {
     "id": "D20",
@@ -396,7 +387,7 @@
     "kind": "Baptism",
     "summary": "Clane register 04206/13 image 40 left, Blackwood, Thomas of James and Marcella Creevy. Sponsors appear Robert Nugent and Catherine Dolan. The parents’ given names, nearby locality and sequence of children strongly match the established couple, though the maiden name is not repeated and exact day is unclear.",
     "source": "https://registers.nli.ie/pages/vtls000634561_040",
-    "status": "Confirmed"
+    "status": "Strong Lead"
   },
   {
     "id": "D31",
@@ -451,5 +442,77 @@
     "summary": "Original registration, entry 162 on page 7 (image identifier 01871192); 6 Summer Street, Dublin, father Michael Creevey, labourer, mother Teresa Creevey formerly Connolly; T. Creevey, mother at the same address, informant. Registered 26 October 1892.",
     "source": "https://www.irishgenealogy.ie/search/",
     "status": "Confirmed"
+  },
+  {
+    "id": "N01",
+    "title": "1901 Census — John Byrne household, 35.1 Royal Canal Bank, Arran Quay, Dublin",
+    "date": "1901",
+    "kind": "Census",
+    "status": "Confirmed",
+    "source": "https://nationalarchives.ie/collections/search-the-census/census-record/#census_year=1901&surname__icontains=Byrne&firstname__icontains=John&county=Dublin&townland__icontains=Royal+Canal",
+    "summary": "John Byrne (36, Kildare, Bricklayer), wife Elizabeth (34, Navan Meath), children Margaret (16), Mary (14), Peter (12), Elizabeth (10), John (8), Emily (2), Frances (0). Exact address match to Peter Francis Byrne's 1920 marriage (35 Royal Canal Phibsborough)."
+  },
+  {
+    "id": "N02",
+    "title": "1911 Census — Lizzie Byrne household, 35.2 Royal Canal Bank, Arran Quay, Dublin",
+    "date": "1911",
+    "kind": "Census",
+    "status": "Strong Lead",
+    "source": "https://nationalarchives.ie/collections/search-the-census/census-record/#census_year=1911&surname__icontains=Byrne&firstname__icontains=John&county=Dublin&townland__icontains=Royal+Canal&id=263289",
+    "summary": "Lizzie Byrne (36, Co Meath, Head, Married 13 yrs, 5 born/5 living), Peter (22, Bricklayer), John (19, Messenger), Emily (12), Frances (10), Kathleen (6), James (5), Patrick (2). Strongly suggests Lizzie is John's second wife (married ~1898) and Peter's biological mother needs confirmation via ~1889 birth cert."
+  },
+  {
+    "id": "N03",
+    "title": "1901 Census — Michael Fleming household, 3 Tower View Cottages, Glasnevin, Dublin",
+    "date": "1901",
+    "kind": "Census",
+    "status": "Confirmed",
+    "source": "https://nationalarchives.ie/collections/search-the-census/census-record/#census_year=1901&surname__icontains=Fleming&firstname__icontains=Michael&county=Dublin&townland__icontains=Tower+View&id=5334030",
+    "summary": "Michael Fleming (40, Co Wicklow, General Labourer), wife Bridget (50, Co Wicklow), John (16, General Porter), Marcella (13, Scholar), Bridget (11, Scholar)."
+  },
+  {
+    "id": "N04",
+    "title": "1911 Census — Michael Fleming household, 4 Slutsend or West Farm (Part Of), Glasnevin Rural, Dublin",
+    "date": "1911",
+    "kind": "Census",
+    "status": "Confirmed",
+    "source": "https://nationalarchives.ie/collections/search-the-census/census-record/#census_year=1911&surname__icontains=Fleming&firstname__icontains=Michael&county=Dublin&townland__icontains=Slutsend&id=30325",
+    "summary": "Michael Fleming (49, Co Wicklow, Grave Digger), wife Sarah (30, Co Wicklow), daughter Bridget (19, Domestic Servant), son Michael (2), daughter Annie (0). Links Tower View Cottages (in Slutsend townland) to Glasnevin Cemetery Grave Digger / 1920 Foreman."
+  },
+  {
+    "id": "N05",
+    "title": "1901 Census — Robert Gray household, 10.1 South Earl Street, Usher's Quay, Dublin",
+    "date": "1901",
+    "kind": "Census",
+    "status": "Confirmed",
+    "source": "https://nationalarchives.ie/collections/search-the-census/census-record/#census_year=1901&surname__icontains=Gray&firstname__icontains=Robert&county=Dublin&townland__icontains=Earl&id=5472190",
+    "summary": "Robert Gray (46, Dublin City, Builder's Labourer), wife Catherine (44, Dublin City), James (19, Builder's Labourer), Bridget (14), Margaret (10), Robert (8), Mary (7)."
+  },
+  {
+    "id": "N06",
+    "title": "1911 Census — Robert Gray household, 10.1 Earl Street South, Usher's Quay, Dublin",
+    "date": "1911",
+    "kind": "Census",
+    "status": "Confirmed",
+    "source": "https://nationalarchives.ie/collections/search-the-census/census-record/#census_year=1911&surname__icontains=Gray&firstname__icontains=Robert&county=Dublin&townland__icontains=Earl&id=326753",
+    "summary": "Robert Gray (56, Dublin City, General Labourer), wife Catherine (52, Dublin City, 9 children born, 6 living), Robert (19, Builder's Labourer), Catherine (8)."
+  },
+  {
+    "id": "N07",
+    "title": "1926 Census — Robert Gray (75) & James Gray (44) households, Earl Street South, Usher's Quay",
+    "date": "1926",
+    "kind": "Census",
+    "status": "Strong Lead",
+    "source": "https://nationalarchives.ie/collections/search-the-1926-census/search-results/?surname__icontains=Gray&county=Dublin&townland__icontains=Earl",
+    "summary": "Robert Gray (75, widower) and son Robert (28) still at Earl Street South; Bridget's older brother James Gray (44) and wife Bridgid (42) with 6 children on the same street."
+  },
+  {
+    "id": "N08",
+    "title": "1926 Census — John Fleming (40) household, Slutsend or West Farm (part of), Glasnevin Rural",
+    "date": "1926",
+    "kind": "Census",
+    "status": "Strong Lead",
+    "source": "https://nationalarchives.ie/collections/search-the-1926-census/search-results/?surname__icontains=Fleming&county=Dublin&townland__icontains=Slutsend",
+    "summary": "Marcella Margaret Fleming's older brother John Fleming (40, born Dublin) and wife Mary (48) still living in Slutsend/West Farm."
   }
 ]
