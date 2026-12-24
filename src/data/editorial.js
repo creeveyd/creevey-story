@@ -2,7 +2,7 @@ export const highlights = [
   {target: 'chapter-II', label: '01 / Kildare', title: 'Ten children through the Famine years?', text: 'Records point to a large household in Coolearagh. The family reconstruction counts ten children, some still tentative.'},
   {target: 'chapter-III', label: '02 / The Liberties', title: 'Nine people on Marrowbone Lane', text: 'Michael, Bridget and seven children fill the census page. The youngest, Christy, is just four months old.'},
   {target: 'chapter-IV', label: '03 / Glasnevin', title: 'From grave digger to foreman', text: 'Michael Fleming worked at Glasnevin Cemetery. The family remembers his granddaughter Madge growing up near the Gravediggers pub.'},
-  {target: 'mystery-2', label: '04 / An open mystery', title: 'The same house. Was it our James?', text: 'A James Creevey died at 3 Marrowbone Lane in 1891, where Michael Joseph was born in 1890. It’s a strong match for his grandfather James, but the recorded age doesn’t fit.'},
+  {target: 'mystery-2', label: '04 / An open mystery', title: 'The same house. Was it our James?', text: 'The 1891 death at 3 Marrowbone Lane is a strong candidate for James: his grandson Michael Joseph was born in that very house in 1890. The recorded age of 65 doesn’t fit an 1832 groom, but ages reported by in-laws on nineteenth-century Irish death certificates could be off by 15 years or more. The match is still unproved.'},
 ]
 
 export const chapters = [
