@@ -1,0 +1,22 @@
+{
+  "name": "creevey-family-history",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "sync-memory": "node scripts/sync-memory.mjs",
+    "build": "vite build",
+    "dev": "vite",
+    "start": "node server.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}

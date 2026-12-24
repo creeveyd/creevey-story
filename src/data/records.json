@@ -1,0 +1,455 @@
+[
+  {
+    "id": "A01",
+    "title": "Mary Creavy & Patrick Colgan",
+    "date": "3 May 1865",
+    "kind": "Marriage",
+    "status": "Unlinked",
+    "summary": "Mary of Staplestown names Thomas Creavy as her father. She is distinct from James’s daughter Mary.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cima-2970141",
+    "image": "records/1865-mary-colgan-2970141.png"
+  },
+  {
+    "id": "A02",
+    "title": "Anne Creevey & Thomas Kane",
+    "date": "19 May 1867",
+    "kind": "Marriage",
+    "status": "Strong Lead",
+    "summary": "Anne of Kilmurry names Thomas Creevy as her father. She may be the Anne baptised in 1831, when James stood as sponsor.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cima-3125601",
+    "image": "records/1867-anne-kane-3125601.png"
+  },
+  {
+    "id": "A03",
+    "title": "Patrick Creevey & Bridget Donohoe",
+    "date": "14 Nov 1869",
+    "kind": "Marriage",
+    "status": "Unlinked",
+    "summary": "Patrick of Kilmurry names Patt Creevey as his father. This is a distinct local Patrick household.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cima-3075581",
+    "image": "records/1869-patrick-donohoe-3075581.png"
+  },
+  {
+    "id": "A04",
+    "title": "Julia Creevy",
+    "date": "16 Mar 1870",
+    "kind": "Death",
+    "status": "Unlinked",
+    "summary": "A widow in Robertstown recorded as 83. No link to James’s household, or to Thady’s wife Judy, is established.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cide-8148560",
+    "image": "records/1870-julia-8148560.png"
+  },
+  {
+    "id": "A05",
+    "title": "Mary Anne Creevy & Timothy Brien",
+    "date": "17 Nov 1870",
+    "kind": "Marriage",
+    "status": "Strong Lead",
+    "summary": "Mary Anne of Coolera names James Creevy, labourer, as her father. The place and father strongly support the 1843 baptism match.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cima-2718231",
+    "image": "records/1870-mary-brien-2718231.png"
+  },
+  {
+    "id": "A06",
+    "title": "Mary Creevy of Kilmurry",
+    "date": "10 Apr 1871",
+    "kind": "Death",
+    "status": "Unlinked",
+    "summary": "Widowed cottier, 56. Jas Creevy was present, but the record does not state how they were related.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cide-7241949",
+    "image": "records/1871-mary-7241949.png"
+  },
+  {
+    "id": "A07",
+    "title": "Timothy Creevey & Anne Behan",
+    "date": "26 May 1872",
+    "kind": "Marriage",
+    "status": "Strong Lead",
+    "summary": "Timothy of Coolera names James Creevey, labourer, as his father. His mother is not named. Michael Mooney appears as a witness.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cima-2771340",
+    "image": "records/1872-timothy-behan-2771340.png"
+  },
+  {
+    "id": "A08",
+    "title": "Catherine Creevey & Andrew Brereton",
+    "date": "17 Feb 1873",
+    "kind": "Marriage",
+    "status": "Strong Lead",
+    "summary": "Catherine of Coolera names James Creevey as her father. This confirms the Catholic marriage and supports the 1845 baptism match.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cima-2802922",
+    "image": "records/1873-catherine-brereton-2802922.png"
+  },
+  {
+    "id": "A09",
+    "title": "Patrick Creevy of Kilmurry",
+    "date": "11 Mar 1875",
+    "kind": "Death",
+    "status": "Strong Lead",
+    "summary": "Married labourer, 70, with Rose Creevy present. He is likely the Patrick on the 1853 Kilmurry valuation.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cide-7582117",
+    "image": "records/1875-patrick-7582117.png"
+  },
+  {
+    "id": "A10",
+    "title": "Alice Creevy",
+    "date": "18 Mar 1876",
+    "kind": "Death",
+    "status": "Unlinked",
+    "summary": "The Naas Workhouse register records a widow aged 88. No family relationship is established.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cide-7669172",
+    "image": "records/1876-alice-7669172.png"
+  },
+  {
+    "id": "A11",
+    "title": "Rose Creevy of Kilmurry",
+    "date": "29 Mar 1877",
+    "kind": "Death",
+    "status": "Strong Lead",
+    "summary": "Widowed cottier, 73; likely Rose Armstrong. James Creevy was present, but his identity and relationship are not stated.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cide-7752539",
+    "image": "records/1877-rose-7752539.png"
+  },
+  {
+    "id": "A12",
+    "title": "James McCreevy, canal lock keeper",
+    "date": "31 Oct 1888",
+    "kind": "Death",
+    "status": "Excluded",
+    "summary": "The 89-year-old lock keeper’s death was registered in March 1889. He is not accepted as James Creevy of Coolearagh; this is the same death as D19.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cide-6837607",
+    "image": "records/1889-james-6837607.png"
+  },
+  {
+    "id": "D00",
+    "title": "Marrowbone Lane",
+    "date": "1926",
+    "kind": "Census",
+    "summary": "Michael and Bridget recorded seven children. On line 9, Christopher’s age is four months. Column (m) gives the length of the marriage. See Michael’s signature below the grid.",
+    "source": "https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=661343",
+    "status": "Confirmed"
+  },
+  {
+    "id": "D01",
+    "title": "Prospect Square",
+    "date": "1926",
+    "kind": "Census",
+    "summary": "Peter’s occupation and employer appear on line 1. Lines 3 and 4 name Michael John and Mary. Line 5 describes Bridget Fleming, a domestic servant, as sister-in-law. No child named Marcella appears here.",
+    "source": "https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=155281",
+    "status": "Confirmed"
+  },
+  {
+    "id": "D02",
+    "title": "William & Ellen Lawlor",
+    "date": "1996 & 2013",
+    "kind": "Burials",
+    "summary": "The family’s extract from the Dardistown extended record shows William’s death date, employer and address, followed by Ellen’s entry. BDT1027 is William’s record reference. The extract does not give his parents’ names.",
+    "source": "https://www.dctrust.ie/genealogy/search.html",
+    "status": "Confirmed"
+  },
+  {
+    "id": "D03",
+    "title": "Railway Street",
+    "date": "1926",
+    "kind": "Census",
+    "summary": "Mary Hunt, a widow born in India, is listed with Patrick, Lizzie, Annie and Michael. Patrick was 24 and out of work. The surname and age alone cannot identify him as Ellen’s father. No Indian ancestry is established for this family.",
+    "source": "https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=565354",
+    "status": "Unlinked"
+  },
+  {
+    "id": "D04",
+    "title": "Michael Creevey & Bridget Gray",
+    "date": "8 Jan 1911",
+    "kind": "Marriage",
+    "summary": "Entry 232, St Catherine’s Roman Catholic church. Michael: labourer, 27 Marrowbone Lane, father Michael Creevey, labourer. Bridget: 10 South Earl Street, father Robert Gray, labourer.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cima-1976111",
+    "status": "Confirmed"
+  },
+  {
+    "id": "D05",
+    "title": "Bridget Gray",
+    "date": "4 Dec 1889",
+    "kind": "Birth",
+    "summary": "Entry 334. Robert Gray, labourer, and Catherine Gray formerly Thorpe; 10 Earl Street. Strong match to the 1911 bride; age in 1926 differs by about two years.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cibi-9594423",
+    "status": "Strong Lead"
+  },
+  {
+    "id": "D06",
+    "title": "Robert Gray & Catherine Thorpe",
+    "date": "15 Feb 1879",
+    "kind": "Marriage",
+    "summary": "Entry 32, St Catherine’s. Fathers read provisionally as Thomas Gray (deceased) and Andrew Thorpe; both labourers.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cima-2650429",
+    "status": "Confirmed"
+  },
+  {
+    "id": "D07",
+    "title": "Michael Creevey Sr.",
+    "date": "5 Mar 1904",
+    "kind": "Death",
+    "summary": "Married labourer, aged 56, 27 Marrowbone Lane. T. Creevey, widow, informant. Bronchitis, three months.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cide-4677429",
+    "status": "Confirmed"
+  },
+  {
+    "id": "D08",
+    "title": "Michael Joseph Creevey",
+    "date": "5 Aug 1890",
+    "kind": "Birth",
+    "summary": "Entry 474. 3 Marrowbone Lane. Father Michael Creevey, labourer; mother Teresa Creevey formerly Connolly. Strong match to the 1911 groom.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cibi-9558457",
+    "status": "Strong Lead"
+  },
+  {
+    "id": "D09",
+    "title": "Peter Francis Byrne & Marcella Margaret Fleming",
+    "date": "8 Jul 1920",
+    "kind": "Marriage",
+    "summary": "St Columba’s. Peter, builder, 35 Royal Canal Phibsborough, father John Byrne builder. Marcella, housekeeper, 3 Tower View Cottages, father Michael Fleming, foreman Glasnevin Cemetery. Witnesses John Joseph Byrne and Bridget Mary Fleming.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cima-1197467",
+    "status": "Confirmed"
+  },
+  {
+    "id": "D10",
+    "title": "Teresa Creevey — candidate",
+    "date": "9 Jul 1924",
+    "kind": "Death",
+    "summary": "Dublin Union Workhouse; widow and charwoman, late of 32 Fingal Street, aged 59. Age differs by around seven years from the Teresa in 1911; do not merge without corroboration.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cide-2427837",
+    "status": "Unresolved"
+  },
+  {
+    "id": "D11",
+    "title": "Michael Creevy & Teresa Connolly",
+    "date": "15 Jun 1879",
+    "kind": "Marriage",
+    "summary": "Entry 95, St Catherine’s Dublin. Both of 35 Marrowbone Lane. Michael’s father clearly reads James Creevy, labourer; Teresa’s father Patrick Connolly, labourer.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cima-2653104",
+    "status": "Confirmed"
+  },
+  {
+    "id": "D12",
+    "title": "James Creevey — unresolved death candidate",
+    "date": "14 Feb 1891",
+    "kind": "Death",
+    "summary": "Entry 268: 3 Marrowbone Lane, aged 65, widower, farmer. Chronic bronchitis; no medical attendant. T. Creevey of the same address, recorded as daughter, present at death. Exact house of Michael Joseph’s 1890 birth. Teresa was Michael Sr’s wife and may have been the informant; that interpretation is unproved. The 1879 occupation differs. Correction: the 1832 marriage makes the reported age 65 inconsistent (would be six at marriage), so neither the death nor its age can be accepted as belonging to direct ancestor James without more corroboration.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cide-3792967",
+    "status": "Unresolved"
+  },
+  {
+    "id": "D13",
+    "title": "Ellen Creevey & Michael Mooney — Kildare lead",
+    "date": "20 Apr 1874",
+    "kind": "Marriage",
+    "summary": "Clane parish, Naas district. Ellen of Cooleera, father James Creevey, farmer. Michael of Blackwood, father John Mooney, farmer. This may be a family of our James but the Dublin link remains unproved. The church marriage of Ellen should be checked for her mother’s name; likely the same James, but not yet a confirmed sibling. The original Clane Catholic marriage entry (image 99) corroborates the wedding and Ellen’s Coolera address; it appears dated 21 April rather than 20 April as on the civil record, and does not name her parents. Witnesses Christopher Farrell and Mary Kelly.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cima-2828683",
+    "status": "Strong Lead"
+  },
+  {
+    "id": "D14",
+    "title": "Jane Creevy",
+    "date": "21 Mar 1848",
+    "kind": "Baptism",
+    "summary": "Clane, microfilm 04206/14, page 24. Jane, daughter of James Creevy and Marcella Behan (surname confirmed more clearly in Kate’s baptism), Coolearagh. The 1879 Catholic marriage links Michael to these parents.",
+    "source": "https://registers.nli.ie/pages/vtls000634562_024",
+    "status": "Confirmed"
+  },
+  {
+    "id": "D15",
+    "title": "Kate Creevey",
+    "date": "May 1850",
+    "kind": "Baptism",
+    "summary": "Clane, microfilm 04206/14, page 28. Kate (first name partly obscured), daughter of James Creevey and Marcella Behan, Coolearagh. Sponsors Lawrence and Catherine Farrell. Exact day obscured. The 1879 Catholic marriage links Michael to these parents.",
+    "source": "https://registers.nli.ie/pages/vtls000634562_028",
+    "status": "Confirmed"
+  },
+  {
+    "id": "D16",
+    "title": "Marcella Crevey",
+    "date": "18 Feb 1865",
+    "kind": "Death",
+    "summary": "Entry 103, Clane and Timahoe North, Naas. Marcella Crevey, aged 51, married, wife of James Crevey. Died of influenza after 15 days, certified. James Crevey, present at death in Cooleera, registered it. The original 1879 Catholic marriage now corroborates Michael’s mother and her deceased status.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cide-8691659",
+    "status": "Confirmed"
+  },
+  {
+    "id": "D17",
+    "title": "James Creevy — Coolearagh East",
+    "date": "1853",
+    "kind": "Land valuation",
+    "summary": "Printed valuation page 123 names James Creevy (Libraries Ireland catalogue incorrectly transcribes Greevy), Timahoe civil parish, Kildare. Map sheet 13, plots 6A and 6B. Immediate lessor William Wilson; land, house and office with land. Total rateable annual valuation £3 10s (not rent). The 1879 Catholic marriage confirms Michael’s parents’ Kildare locality and names.",
+    "source": "https://griffiths.librariesireland.ie/page/137139?record=645990",
+    "status": "Strong Lead"
+  },
+  {
+    "id": "D18",
+    "title": "Maryanne Creevy (name partly obscured)",
+    "date": "23 Apr 1843",
+    "kind": "Baptism",
+    "summary": "Clane microfilm 04206/14 page 11, right-hand page. Child appears to be Maryanne (initial letters hidden by an overlapping leaf); parents clearly James Creevy and Marcella Behan, Coolearagh, sponsors William and Rose Dunne. The visible word Michael at far left is on a separate underlying page, not the child in this entry. This is not Michael’s baptism.",
+    "source": "https://registers.nli.ie/pages/vtls000634562_011",
+    "status": "Confirmed"
+  },
+  {
+    "id": "D19",
+    "title": "James McCreevy — separate death candidate",
+    "date": "31 Oct 1888",
+    "kind": "Death",
+    "summary": "Entry 143, Rathmore, Naas district. James McCreevy, widower, aged 89, lock keeper, 14th Lock Grand Canal, died of paralysis. Kate McCreevy of same address present at death. Registered 13 March 1889. Age, occupation and place distinguish him from James who died in Dublin in 1891; no established relationship to the Kildare farmer.",
+    "source": "https://www.irishgenealogy.ie/view/?record_id=cide-6837607",
+    "status": "Excluded"
+  },
+  {
+    "id": "D20",
+    "title": "Michael Creevy & Teresa Conolly — Catholic register",
+    "date": "15 Jun 1879",
+    "kind": "Church marriage",
+    "summary": "St Catherine’s, Dublin, microfilm 07140/07, image 51, printed page 46, entry 87. Michael Creevy, Clane, Co. Kildare, son of James and Marcella (marked deceased), parents’ address Staplestown, Co. Kildare. Teresa Conolly, 35 Marrowbone Lane, daughter of Patrick and Catherine, same address. Witnesses John Egan, 50 Smithfield, and Mary Anne Conolly, 35 Marrowbone Lane. Same wedding as civil entry 95. The rare pairing of names and the documented Clane/Staplestown locality strongly identify James and Marcella Behan of Coolearagh as Michael’s parents.",
+    "source": "https://registers.nli.ie/pages/vtls000633547_051",
+    "status": "Confirmed"
+  },
+  {
+    "id": "D21",
+    "title": "Eliza Creevy",
+    "date": "1841",
+    "kind": "Baptism",
+    "summary": "Clane register, image 7, left page. Day 9 (probably September, but heading is unclear and some entries are out of sequence), Coolera. Eliza of Jas Creevy & Marcella Behan; sponsors Jas Clinton and Bridget Cusack. This establishes that the couple were parents by 1841.",
+    "source": "https://registers.nli.ie/pages/vtls000634562_007",
+    "status": "Confirmed"
+  },
+  {
+    "id": "D22",
+    "title": "Catherine and Ellen Creevy — Clane marriages",
+    "date": "1873–74",
+    "kind": "Marriage register",
+    "summary": "Left page, 17 Feb 1873: Andrew Brereton (surname reading provisional) of Blackwood married Catherine Creevy of Coolera, witnesses appear John Behan and Anastatia Brereton. Right page, apparently 21 Apr 1874: Michael Mooney of Blackwood married Ellen Creevy of Coolera, witnesses Christopher Farrell and Mary Kelly. Ellen’s civil certificate gives 20 Apr and her father James, farmer. The church entries do not give parents, so neither bride is placed in the confirmed tree on this evidence alone.",
+    "source": "https://registers.nli.ie/pages/vtls000634562_099",
+    "status": "Strong Lead"
+  },
+  {
+    "id": "D23",
+    "title": "Creevy households — Staplestown and Gilltown",
+    "date": "1831",
+    "kind": "Baptisms",
+    "summary": "30 Jan 1831, Staplestown: Anne of Thomas and Mary Creevy, sponsor James Creevy and Anne (surname not clear). 13 Feb, Gilltown: Tim of Thady Creevy and Judy, sponsors Thomas Creevy and Margaret Wills. The adult James is not yet identified; if James’s likely 1891 death age were right, he would be too young to be this sponsor.",
+    "source": "https://registers.nli.ie/pages/vtls000634561_008",
+    "status": "Unlinked"
+  },
+  {
+    "id": "D24",
+    "title": "Ally Creevy — Gilltown",
+    "date": "31 Mar 1833",
+    "kind": "Baptism",
+    "summary": "Ally of Thady Creevy and Judy Canavan, Gilltown; sponsors Pat and Ellen Cross. This gives the mother’s maiden name and supports the likely identification of this family with the 1830 Timothy Creevy tithe entry in Ballynafagh. This relationship to James is unknown. The same image records Eliza of Thomas and Mary Creevy at Staplestown in June 1833.",
+    "source": "https://registers.nli.ie/pages/vtls000634561_015",
+    "status": "Unlinked"
+  },
+  {
+    "id": "D25",
+    "title": "Margaret Creevy — Staplestown",
+    "date": "17 Sep 1833",
+    "kind": "Baptism",
+    "summary": "Staplestown, Margaret of James and a woman whose given name is faint (possibly Madge or Maria), surname Creevy; sponsors William Creevy and Mary Dunne. This documents a James as a father at Staplestown by 1833, but does not prove that he was Michael’s father. The 1891 recorded death age of 65 would make the decedent only about seven at this baptism; he cannot be this father if that age is anywhere near correct. Subsequent discovery: James was married to Madge Behan on 5 November 1832, witnessed by William Creevy, who also sponsored this child. The faint maternal name appears Madge. This greatly strengthens the identification as their daughter, though the exact reading remains tentative.",
+    "source": "https://registers.nli.ie/pages/vtls000634561_017",
+    "status": "Strong Lead"
+  },
+  {
+    "id": "D26",
+    "title": "Marcella Creevey — 1836 baptism",
+    "date": "1836",
+    "kind": "Baptism",
+    "summary": "Clane register 04206/13 image 29 (also image 30), lower left. Coolera, day 12 under July heading (the page includes out-of-sequence entries). Marcella of Jas Creevey and Marcella Behan; sponsors Thomas Creevey and Margaret Farrell (last surname reading provisional). This is the earliest unequivocal baptism found to name both parents.",
+    "source": "https://registers.nli.ie/pages/vtls000634561_029",
+    "status": "Confirmed"
+  },
+  {
+    "id": "D27",
+    "title": "Mary Creevy — Staplestown baptism",
+    "date": "28 Mar 1835",
+    "kind": "Baptism",
+    "summary": "Staplestown, Mary of James and Madge Creevy; sponsors appear Patrick Hanlon and Ally Farrell. The same surname, locality and nearby timing suggest a possible link to our family, but the mother’s name Madge is not explicitly Marcella or Behan. No confirmed family link is asserted. The family elsewhere remembers a later Marcella Byrne as Madge, so a local use of Madge for Marcella is plausible; that is not proof this 1835 mother was Marcella Behan. The 1832 marriage of James Creevy and Madge Behan in this same parish now provides direct support for the identity of the parents; likely their daughter.",
+    "source": "https://registers.nli.ie/pages/vtls000634561_024",
+    "status": "Strong Lead"
+  },
+  {
+    "id": "D28",
+    "title": "Catherine Creevy — Patrick and Rose Armstrong",
+    "date": "28 Oct 1836",
+    "kind": "Baptism",
+    "summary": "Staplestown, Catherine of Patrick Creevy and Rose Armstrong, sponsors Tim Kinlan and Mary Cross (readings provisional). Could be the Patrick and Rose recorded in prior Staplestown baptisms; their relationship to James is unknown.",
+    "source": "https://registers.nli.ie/pages/vtls000634561_031",
+    "status": "Unlinked"
+  },
+  {
+    "id": "D29",
+    "title": "James Creevy & Madge Behan — marriage",
+    "date": "5 Nov 1832",
+    "kind": "Marriage",
+    "summary": "Clane Catholic register 04206/13 image 46, right-hand page, entry dated 5 November 1832. James Creevy to Madge Behan. Witnesses William Creevy and James Norton (last name reading provisional). Their later children’s baptisms record the bride as Marcella Behan; the same combination of surname, parish and subsequent family records identifies this couple with very high confidence. Neither parent’s name is stated.",
+    "source": "https://registers.nli.ie/pages/vtls000634561_046",
+    "status": "Confirmed"
+  },
+  {
+    "id": "D30",
+    "title": "Thomas Creevy — 1839 baptism",
+    "date": "Oct 1839",
+    "kind": "Baptism",
+    "summary": "Clane register 04206/13 image 40 left, Blackwood, Thomas of James and Marcella Creevy. Sponsors appear Robert Nugent and Catherine Dolan. The parents’ given names, nearby locality and sequence of children strongly match the established couple, though the maiden name is not repeated and exact day is unclear.",
+    "source": "https://registers.nli.ie/pages/vtls000634561_040",
+    "status": "Confirmed"
+  },
+  {
+    "id": "D31",
+    "title": "Catherine Creevy — 1845 baptism",
+    "date": "Feb 1845",
+    "kind": "Baptism",
+    "summary": "Clane register 04206/14 image 15 right, Coolera, Catherine of James Creevy and Madge Beghan. Sponsors appear James and Mary Kelly (first sponsor surname unclear). The previously uncertain mother’s name is now supported by James’s 1832 marriage to Madge Behan. The exact baptism day is obscured. It remains unproved whether she is Catherine who married Andrew Brereton in 1873.",
+    "source": "https://registers.nli.ie/pages/vtls000634562_015",
+    "status": "Strong Lead"
+  },
+  {
+    "id": "D32",
+    "title": "Patrick Creevy — James and Rose",
+    "date": "1 Apr 1838",
+    "kind": "Baptism",
+    "summary": "Coolera, Pat of James and Rose Creevy, sponsors Michael Rorke and Anne Flood. The mother is clearly written Rose, not Madge/Marcella. It may be another James Creevy or a clerical mistake; do not attach to the confirmed family.",
+    "source": "https://registers.nli.ie/pages/vtls000634561_035",
+    "status": "Unlinked"
+  },
+  {
+    "id": "D33",
+    "title": "Thomas Creevy — Corkeragh landholding",
+    "date": "1853",
+    "kind": "Land valuation",
+    "summary": "Griffith’s Valuation printed p96: Thomas Creevy, Corkeragh (Ballynafagh), plot 1 on OS sheet 9. Henry Coates was his immediate lessor; house and 3 acres, 0 roods, 12 perches, rated 13 shillings per year. Corkeragh adjoins Staplestown. This may be the Thomas appearing as sponsor in the Creevy–Behan baptisms; that identity and relationship are not proven.",
+    "source": "https://griffiths.librariesireland.ie/page/137110?record=644396",
+    "status": "Strong Lead"
+  },
+  {
+    "id": "D34",
+    "title": "Patrick Creavy — Kilmurry landholding",
+    "date": "1853",
+    "kind": "Land valuation",
+    "summary": "Griffith’s Valuation printed p112: Patrick Creavy, Kilmurry civil parish Clane, plot 7a on OS sheets 9–10. Immediate lessor William Farrell; house and land, rated £1 4s per year. Kilmurry borders Corkeragh; the spelling is printed Creavy. Connection to the Patrick and Rose Creevy parish household remains unproved.",
+    "source": "https://griffiths.librariesireland.ie/page/137126?record=645286",
+    "status": "Strong Lead"
+  },
+  {
+    "id": "D35",
+    "title": "Ann Creevy — Gilltown baptism",
+    "date": "9 Dec 1788",
+    "kind": "Baptism",
+    "summary": "Clane Catholic register 04206/12 image 7, right-hand page, Gilltown: Ann daughter of Thos Creevy and Margrett Langan; sponsors appear Patt Cross and Judith Walsh. Date belongs to the December 1788 series. This is the earliest local Creevy family found to date. A Timothy Creevy was later recorded in Gilltown in the 1830 tithe, but the missing registers between 1789 and 1825 prevent proving kinship to this family or to James.",
+    "source": "https://registers.nli.ie/pages/vtls000634560_007",
+    "status": "Unlinked"
+  },
+  {
+    "id": "D36",
+    "title": "Edward Creevey",
+    "date": "17 Oct 1892",
+    "kind": "Birth",
+    "summary": "Original registration, entry 162 on page 7 (image identifier 01871192); 6 Summer Street, Dublin, father Michael Creevey, labourer, mother Teresa Creevey formerly Connolly; T. Creevey, mother at the same address, informant. Registered 26 October 1892.",
+    "source": "https://www.irishgenealogy.ie/search/",
+    "status": "Confirmed"
+  }
+]

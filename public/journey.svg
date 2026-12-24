@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="626" height="570" viewBox="0 0 626 570">
+<title>From Kildare to Dublin</title>
+<defs>
+  <pattern id="grid" patternUnits="userSpaceOnUse" width="28" height="28"><path d="M28 0H0v28" fill="none" stroke="#9fb09b" stroke-opacity=".13" stroke-width="1"/></pattern>
+  <clipPath id="frame"><path d="M28 28h570v514H28z"/></clipPath>
+</defs>
+<path fill="#24342a" d="M0 0h626v570H0z"/><path fill="url(#grid)" d="M28 28h570v514H28z"/>
+<g clip-path="url(#frame)">
+ <g fill="none" stroke="#8f9b78" stroke-opacity=".24"><path d="M-138 34 C-12 -82,25 100,113 24 S282 -30,348 7"/><path d="M46 34 C172 -82,209 100,297 24 S466 -30,532 7"/><path d="M230 34 C356 -82,393 100,481 24 S650 -30,716 7"/><path d="M414 34 C540 -82,577 100,665 24 S834 -30,900 7"/><path d="M-138 117 C-12 1,25 183,113 107 S282 53,348 90"/><path d="M46 117 C172 1,209 183,297 107 S466 53,532 90"/><path d="M230 117 C356 1,393 183,481 107 S650 53,716 90"/><path d="M414 117 C540 1,577 183,665 107 S834 53,900 90"/><path d="M-138 200 C-12 84,25 266,113 190 S282 136,348 173"/><path d="M46 200 C172 84,209 266,297 190 S466 136,532 173"/><path d="M230 200 C356 84,393 266,481 190 S650 136,716 173"/><path d="M414 200 C540 84,577 266,665 190 S834 136,900 173"/><path d="M-138 283 C-12 167,25 349,113 273 S282 219,348 256"/><path d="M46 283 C172 167,209 349,297 273 S466 219,532 256"/><path d="M230 283 C356 167,393 349,481 273 S650 219,716 256"/><path d="M414 283 C540 167,577 349,665 273 S834 219,900 256"/><path d="M-138 366 C-12 250,25 432,113 356 S282 302,348 339"/><path d="M46 366 C172 250,209 432,297 356 S466 302,532 339"/><path d="M230 366 C356 250,393 432,481 356 S650 302,716 339"/><path d="M414 366 C540 250,577 432,665 356 S834 302,900 339"/><path d="M-138 449 C-12 333,25 515,113 439 S282 385,348 422"/><path d="M46 449 C172 333,209 515,297 439 S466 385,532 422"/><path d="M230 449 C356 333,393 515,481 439 S650 385,716 422"/><path d="M414 449 C540 333,577 515,665 439 S834 385,900 422"/><path d="M-138 532 C-12 416,25 598,113 522 S282 468,348 505"/><path d="M46 532 C172 416,209 598,297 522 S466 468,532 505"/><path d="M230 532 C356 416,393 598,481 522 S650 468,716 505"/><path d="M414 532 C540 416,577 598,665 522 S834 468,900 505"/><path d="M-138 615 C-12 499,25 681,113 605 S282 551,348 588"/><path d="M46 615 C172 499,209 681,297 605 S466 551,532 588"/><path d="M230 615 C356 499,393 681,481 605 S650 551,716 588"/><path d="M414 615 C540 499,577 681,665 605 S834 551,900 588"/>
+ <path d="M-8 429c97-31 204-132 317-91 57 22 102-40 128-87 36-65 104-62 190-49" stroke="#889f8b" stroke-width="5" stroke-opacity=".45" />
+ </g>
+ <path d="M407 520c-61-45-8-91 59-111 49-15 42-46 21-75-25-36-5-76 45-111l95-38v385H423z" fill="#32493b"/>
+ <path d="M407 520c-61-45-8-91 59-111 49-15 42-46 21-75-25-36-5-76 45-111l95-38" fill="none" stroke="#91aa96" stroke-opacity=".62"/>
+ <g fill="none" stroke="#91aa96" stroke-opacity=".28"><path d="M491 514q72-13 122-64M516 532q72-13 122-64M475 489q72-13 122-64M526 380q59 14 106-38M515 350q59 14 106-38M531 322q53 9 101-46M543 294q53 9 101-46"/></g>
+ <path d="M113 226Q154 255 183 324 Q264 341 341 295 Q400 262 473 266 Q465 217 461 165" fill="none" stroke="#e5ad69" stroke-width="2.5" stroke-dasharray="3 8" stroke-linecap="round"/>
+ <g stroke="#edc888" fill="#263b2e" stroke-width="2.2">
+ <circle cx="113" cy="226" r="6"/><circle cx="183" cy="324" r="8"/><circle cx="473" cy="266" r="8"/><circle cx="461" cy="165" r="6"/>
+ </g>
+ <g fill="#f7e5be" font-family="Georgia,serif" font-size="19">
+ <text x="57" y="206">Gilltown</text><text x="89" y="363">Coolearagh East</text>
+ <text x="474" y="143" text-anchor="end">Cabra &amp; Glasnevin</text>
+ <text x="455" y="244" text-anchor="end">Marrowbone Lane</text>
+ </g>
+ <g fill="#a9baa9" font-family="monospace" font-size="12" letter-spacing="3">
+ <text x="137" y="164">CO. KILDARE</text><text x="340" y="362">DUBLIN</text>
+ <text x="510" y="439" transform="rotate(-32 510 439)" font-size="10">DUBLIN BAY</text>
+ </g>
+ <g stroke="#d9c290" fill="#e4ce9f"><path d="M531 108v54m-27-27h54" opacity=".55"/><path d="m531 110 6 25-6-3-6 3z"/><text x="531" y="100" stroke="none" text-anchor="middle" font-family="monospace" font-size="11">N</text></g>
+</g>
+<path fill="none" stroke="#bba271" stroke-opacity=".65" d="M28 28h570v514H28zM36 36h554v498H36z"/>
+<g fill="#ccb78c" font-family="monospace" font-size="10.5" letter-spacing="2"><text x="57" y="69">IRELAND  /  FAMILY JOURNEYS</text><text x="57" y="505">ILLUSTRATED MAP · NOT TO SCALE</text></g>
+</svg>

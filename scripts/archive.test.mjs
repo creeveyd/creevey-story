@@ -1,0 +1,102 @@
+import assert from 'node:assert/strict'
+import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises'
+import { once } from 'node:events'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import test from 'node:test'
+import { chapters, locations, mysteries } from '../src/data/editorial.js'
+import { createAppServer } from '../server.mjs'
+import { readApprovedUpdates } from './sync-memory.mjs'
+
+const load = async name => JSON.parse(await readFile(new URL('../src/data/' + name + '.json', import.meta.url)))
+async function fixture(t) {
+  const dir = await mkdtemp(join(tmpdir(), 'creevey-check-'))
+  t.after(() => rm(dir, { recursive: true, force: true }))
+  return dir
+}
+
+test('the archive’s 12 scans and 37 core entries are complete and correctly cross-referenced', async () => {
+  const records = await load('records')
+  const ids = new Set(records.map(r => r.id))
+  assert.equal(ids.size, 49)
+  assert.equal(records.length, 49)
+  assert.equal(records.filter(r => r.image).length, 12)
+  for (const r of records.filter(r => r.image)) {
+    const bytes = await readFile(new URL('../public/' + r.image, import.meta.url))
+    assert.equal(bytes.readUInt32BE(16), 1400)
+    assert.equal(new URL(r.source).hostname, 'www.irishgenealogy.ie')
+    assert.doesNotMatch(r.image, /6837607-a/)
+  }
+  for (const page of [...chapters, ...mysteries]) for (const id of page.records) assert.ok(ids.has(id), id)
+  for (const { record } of locations) if (record) assert.ok(ids.has(record), record)
+})
+
+test('profile relationships resolve without cycles and do not infer James’s parents', async () => {
+  const people = await load('people')
+  const profiles = new Map(people.map(p => [p.id, p]))
+  const records = new Set((await load('records')).map(r => r.id))
+  function walk(id, seen = []) {
+    assert.ok(!seen.includes(id) && profiles.has(id), id)
+    for (const parent of profiles.get(id).parents) walk(parent, [...seen, id])
+  }
+  assert.ok(people.length >= 55)
+  for (const p of people) {
+    walk(p.id)
+    for (const id of p.siblings) assert.ok(profiles.has(id) && id !== p.id, id)
+    for (const id of p.provisionalParents) assert.ok(p.parents.includes(id), id)
+    for (const id of p.documents) assert.ok(records.has(id), id)
+  }
+  assert.deepEqual(profiles.get('P37').parents, [])
+  assert.deepEqual(profiles.get('P56').provisionalParents, ['P37'])
+  for (const id of ['P00', 'P01', 'P02', 'P32']) assert.equal(profiles.get(id).dates, 'Private')
+})
+
+test('sync reads approved Markdown, JSON and CSV recursively, not unreviewed research', async t => {
+  const dir = await fixture(t)
+  await mkdir(join(dir, 'batch'))
+  await Promise.all([
+    writeFile(join(dir, 'batch', 'note.md'), '---\npublish: true\n---\n# New evidence\nA baptism.'),
+    writeFile(join(dir, 'table.csv'), '# publish: true\nid,note\nA02,lead'),
+    writeFile(join(dir, 'note.json'), JSON.stringify({ publish: true, title: 'Census', content: 'Transcription' })),
+    writeFile(join(dir, 'private.md'), '# Do not publish'),
+    writeFile(join(dir, 'unlisted.json'), JSON.stringify({ content: 'Do not publish' })),
+  ])
+  const updates = await readApprovedUpdates(dir)
+  assert.deepEqual(updates.map(u => u.title).sort(), ['Census', 'New evidence', 'table'])
+  assert.ok(updates.every(u => !isNaN(Date.parse(u.timestamp)) && u.filename && u.content))
+  assert.equal(updates.find(u => u.title === 'New evidence').filename, 'batch/note.md')
+})
+
+test('sync handles empty or missing directories and invalid files', async t => {
+  const dir = await fixture(t)
+  assert.deepEqual(await readApprovedUpdates(dir), [])
+  assert.deepEqual(await readApprovedUpdates(join(dir, 'missing')), [])
+  await writeFile(join(dir, 'broken.json'), '{invalid')
+  const warnings = []
+  assert.deepEqual(await readApprovedUpdates(dir, msg => warnings.push(msg)), [])
+  assert.deepEqual(warnings, ['Skipped unreadable or invalid research note: broken.json'])
+})
+
+test('production serves the app, SPA fallback, HEAD and meaningful error statuses', async t => {
+  const dir = await fixture(t)
+  await Promise.all([
+    writeFile(join(dir, 'index.html'), '<title>Creevey Story</title>'),
+    writeFile(join(dir, 'icon.svg'), '<svg/>'),
+  ])
+  const server = createAppServer(dir)
+  server.listen(0, '127.0.0.1')
+  await once(server, 'listening')
+  t.after(() => new Promise(resolve => server.close(resolve)))
+  const base = 'http://127.0.0.1:' + server.address().port
+  const home = await fetch(base)
+  assert.equal(await home.text(), '<title>Creevey Story</title>')
+  assert.equal(home.headers.get('x-robots-tag'), 'noindex, nofollow')
+  const fallback = await fetch(base + '/story', { headers: { Accept: 'text/html' } })
+  assert.equal(await fallback.text(), '<title>Creevey Story</title>')
+  const head = await fetch(base + '/icon.svg', { method: 'HEAD' })
+  assert.equal(head.headers.get('content-type'), 'image/svg+xml')
+  assert.equal(await head.text(), '')
+  assert.equal((await fetch(base + '/missing.png')).status, 404)
+  assert.equal((await fetch(base + '/%ZZ')).status, 400)
+  assert.equal((await fetch(base, { method: 'POST' })).status, 405)
+})
