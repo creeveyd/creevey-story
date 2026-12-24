@@ -80,7 +80,10 @@ function Hero() {
 function Highlights() {
   return <aside className="container highlights" aria-labelledby="highlights-title">
     <div className="eyebrow">Four moments to share</div><h2 id="highlights-title">Start with a story that grabs you</h2>
-    <div className="highlights-grid">{highlights.map(item => <a href={'#' + item.target} key={item.target} className="highlight">
+    <div className="highlights-grid">{highlights.map(item => <a href={'#' + item.target} key={item.target} className="highlight" onClick={() => {
+      const target = document.getElementById(item.target)
+      if (target instanceof HTMLDetailsElement) target.open = true
+    }}>
       <span className="eyebrow">{item.label}<ArrowUpRight size={16} /></span><h3>{item.title}</h3><p>{item.text}</p>
     </a>)}</div>
   </aside>

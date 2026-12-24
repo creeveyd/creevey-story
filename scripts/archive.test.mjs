@@ -36,6 +36,10 @@ test('the archive’s 12 scans and eight new census entries are complete and ded
   for (const chapter of chapters) assert.ok(chapter.evidence.length)
   const targets = new Set([...chapters.map(chapter => 'chapter-' + chapter.id), ...mysteries.map((_, i) => 'mystery-' + (i + 1))])
   for (const item of highlights) assert.ok(targets.has(item.target))
+  const deathCase = mysteries.findIndex(mystery => mystery.records.includes('D12'))
+  assert.ok(deathCase >= 0)
+  assert.doesNotMatch(mysteries[deathCase].title, /father/)
+  assert.ok(highlights.some(item => item.target === 'mystery-' + (deathCase + 1)))
 })
 
 test('profile relationships resolve without cycles and do not infer James’s parents', async () => {
