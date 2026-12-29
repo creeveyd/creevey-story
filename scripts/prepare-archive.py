@@ -174,18 +174,24 @@ def lawlor_supplement(folder, people):
     profiles = {p["id"]: p for p in people}
     profiles["P05"].update(
         aliases="Bill · Sonny",
-        bio="Bill worked for Aer Lingus. His family remembers him moving from inner-city Dublin through Donnycarney to Whitehall. Thom’s lists a William Lawlor at the family’s address, 12 Glencorp Road, in 1972 and 1986, a likely match. The Dublin Cemeteries Trust search matches that address and records his burial at Dardistown in 1996, aged 59. His parents are still unknown.",
+        bio="Bill worked for Aer Lingus. His family remembers him moving from inner-city Dublin through Donnycarney to Whitehall. Thom’s lists a William Lawlor at the family’s address, 12 Glencorp Road, in 1972 and 1986, a likely match. The Dublin Cemeteries Trust search matches that address and records his burial at Dardistown in 1996, aged 59. The family remembers his mother as Maisie O’Driscoll; her identity is not yet verified in the records, and his father’s name is unknown.",
         documents=["D02", "N10", "N09", "N13", "N14"],
     )
     profiles["P06"].update(
         bio="Missy’s 2013 RIP.ie notice identifies her as the widow of William ‘Sonny’ Lawlor and names Whitehall as her home. The Dublin Cemeteries Trust search matches 12 Glencorp Road and records her burial at Dardistown in 2013, aged 77. Family recollection names Patrick and Catherine Hunt as her parents; Catherine’s birth surname is still unknown.",
         documents=["D02", "N09", "N11"],
     )
-    for id_ in ("P11", "P12"):
-        profiles[id_].update(
-            bio="Bill’s parents are still unknown. The Donnycarney listings for Leo Lawlor and J. Lalor have not been linked to Bill. The next step is to request his 1936 birth registration and his marriage to Ellen Hunt around 1960 from the GRO Research Room.",
-            documents=["N15", "N16", "N17"],
-        )
+    profiles["P11"].update(
+        bio="Bill’s father’s name is still unknown. The Donnycarney listings for Leo Lawlor and J. Lalor have not been linked to Bill. A Dublin marriage between a Lawlor and an O’Driscoll before 1936 could give his name; compare it with Bill’s 1936 birth registration.",
+        documents=["N15", "N16", "N17"],
+    )
+    profiles["P12"].update(
+        name="Maisie O’Driscoll",
+        aliases="Maisie Lawlor",
+        dates="Dates unknown",
+        status="Family Account",
+        bio="The family remembers Bill’s mother as Maisie Lawlor, née O’Driscoll. No record yet verifies the identification. In civil records her given name may appear as Mary or Margaret, but neither is established.",
+    )
     catalogue = {
         "N09": ("13 Sep 2013", "Death notice", "Confirmed", "The RIP.ie notice identifies Ellen of Whitehall as the widow of William ‘Sonny’ Lawlor and announces burial at Dardistown Cemetery."),
         "N10": ("1996", "Burials", "Confirmed", "Dublin Cemeteries Trust record 787608 matches an address search for 12 Glencorp Road. William was buried at Dardistown, aged 59. The public preview does not verify the plot."),

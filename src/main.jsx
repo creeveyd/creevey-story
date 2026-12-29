@@ -12,7 +12,8 @@ const updates = Object.values(import.meta.glob('./data/memoryUpdates.json', { ea
 const byPerson = Object.fromEntries(people.map(person => [person.id, person]))
 const byRecord = Object.fromEntries(records.map(record => [record.id, record]))
 const nav = [['story', 'The story'], ['tree', 'Family tree'], ['map', 'Migration map'], ['archive', 'Original records'], ['research', 'Open mysteries']]
-const crest = <img width="40" height="40" src="/icon.svg" alt="" />
+const assetUrl = path => import.meta.env.BASE_URL + path
+const crest = <img width="40" height="40" src={assetUrl('icon.svg')} alt="" />
 const photos = {
   I: ['bog-of-allen.jpg', 'Bog of Allen, looking towards Croghan Hill', 'Sarah · Public domain', 'Bog_of_Allen_-_Croghan_Hill.jpg'],
   III: ['thomas-street.jpg', 'Thomas Street in the Liberties today', 'Wikimedia Commons · CC0', 'Fades_and_Blades._130_Thomas_Street,_Dublin,_Ireland._The_oldest_house_in_Dublin.jpg'],
@@ -67,7 +68,7 @@ function Hero() {
         </div>
       </div>
       <figure className="hero-art">
-        <img src="/journey.svg" alt="Illustrated journey from Gilltown and Coolearagh in Kildare to Marrowbone Lane in Dublin" width="626" height="570" />
+        <img src={assetUrl('journey.svg')} alt="Illustrated journey from Gilltown and Coolearagh in Kildare to Marrowbone Lane in Dublin" width="626" height="570" />
         <figcaption className="art-caption"><span>Plate 01</span> The road from Kildare to Dublin <Compass size={15} /></figcaption>
       </figure>
     </div>
@@ -92,7 +93,7 @@ function Highlights() {
 function ChapterPhoto({ photo }) {
   const [file, caption, credit, source] = photo
   return <figure className="chapter-figure photo">
-    <img src={'/photos/' + file} alt={caption} loading="lazy" />
+    <img src={assetUrl('photos/' + file)} alt={caption} loading="lazy" />
     <figcaption>{caption} · <a href={'https://commons.wikimedia.org/wiki/File:' + source} target="_blank" rel="noreferrer">{credit}</a>
       {file === 'aer-lingus.jpg' && <> · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noreferrer">License</a></>}
     </figcaption>
@@ -135,7 +136,7 @@ function Story({ openRecord, shareMemory }) {
           <button className="button primary" onClick={shareMemory}>Share a memory with Daniel</button>
         </aside>}
         {ch.image && <figure className="chapter-figure">
-          <button onClick={() => openRecord(ch.image)} aria-label={'View scan: ' + byRecord[ch.image].title}><img src={'/' + byRecord[ch.image].image} alt="Handwritten civil marriage register, 1873" loading="lazy" /><ZoomIn size={18} /></button>
+          <button onClick={() => openRecord(ch.image)} aria-label={'View scan: ' + byRecord[ch.image].title}><img src={assetUrl(byRecord[ch.image].image)} alt="Handwritten civil marriage register, 1873" loading="lazy" /><ZoomIn size={18} /></button>
           <figcaption>Fig. 02 · Clane civil marriage register · 1873</figcaption>
         </figure>}
         </div>
@@ -220,7 +221,7 @@ function Archive({ openRecord }) {
     <p className="result-count" role="status">{displayed.length !== matches.length ? `${displayed.length} of ${matches.length} records` : `${matches.length} ${matches.length === 1 ? 'record' : 'records'}`} · {archiveFilters[filter][0]}</p>
     <div id="archive-results" className={'record-grid' + (originalScans ? ' scan-grid' : '')}>{displayed.map(record => <article className="record-card" key={record.id}>
       {record.image && <button className="scan-preview" onClick={() => openRecord(record.id)} aria-label={'Zoom scan: ' + record.title}>
-        <img src={'/' + record.image} alt="" loading="lazy" /><ZoomIn size={17} />
+        <img src={assetUrl(record.image)} alt="" loading="lazy" /><ZoomIn size={17} />
       </button>}
       <div className="record-body">
         <div className="record-meta"><span>{record.id} / {record.kind}</span><Evidence status={record.status} /></div>
@@ -283,14 +284,14 @@ function ScanViewer({ record }) {
       <output aria-live="polite">{Math.round(zoom * 100)}%</output>
       <button type="button" onClick={() => changeZoom(zoom + 0.5)} disabled={zoom >= 3} aria-label="Zoom in"><ZoomIn size={17} /></button>
       <button type="button" className="zoom-reset" onClick={() => changeZoom(1)}>Reset</button>
-      <a href={'/' + record.image} target="_blank" rel="noreferrer">Full-size scan <ArrowUpRight size={14} /></a>
+      <a href={assetUrl(record.image)} target="_blank" rel="noreferrer">Full-size scan <ArrowUpRight size={14} /></a>
     </div>
     <div ref={windowRef} className="zoom-window" tabIndex="0" role="region" aria-label="Scrollable record scan; pinch to zoom"
       onPointerDown={event => {
         points.current.set(event.pointerId, [event.clientX, event.clientY])
         event.currentTarget.setPointerCapture(event.pointerId)
       }} onPointerMove={move} onLostPointerCapture={event => points.current.delete(event.pointerId)}>
-      <img src={'/' + record.image} draggable={false} alt={'Original civil register for ' + record.title} style={{ width: (zoom * 100) + '%' }} />
+      <img src={assetUrl(record.image)} draggable={false} alt={'Original civil register for ' + record.title} style={{ width: (zoom * 100) + '%' }} />
     </div>
   </div>
 }
